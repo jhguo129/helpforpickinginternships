@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <!-- 移动端优先：让页面按设备宽度渲染 -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>手心手背都是屎，帮你选个没那么屎的 · 文科生反向测岗</title>
+  <meta name="description" content="17 道题，从 35 个真实互联网/外企/金融/广告实习岗位里，帮文科生找到最不难受的 Top 3。反向排除法，越答越懂你。" />
+  <meta name="keywords" content="文科生实习, 反向测岗, 岗位测评, 实习推荐, 大学生求职" />
+  <meta name="author" content="郭佳昊" />
+  <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+
+  <!-- Open Graph（微信/朋友圈/小红书分享卡片） -->
+  <meta property="og:title" content="手心手背都是屎，帮你选个没那么屎的" />
+  <meta property="og:description" content="17 道题，帮文科生找到最不难受的实习 Top 3" />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="og-image.png" />
+  <meta property="og:url" content="" /><!-- 用户上线后填 -->
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image" />
+
+  <link rel="stylesheet" href="main.css" />
+</head>
+<body>
+  <!-- 整个应用都渲染在这个容器里，由 JS 根据路由切换内容 -->
+  <main id="app" class="app-container">
+    <!-- 加载中占位 -->
+    <div class="loading">正在加载…</div>
+  </main>
+
+  <!-- 脚本按依赖顺序加载：先引擎 + 选题器，再各页面模块，最后主控启动 -->
+  <script src="engine.js"></script>
+  <script src="selector.js"></script>
+  <script src="quiz.js"></script>
+  <script src="result.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,523 @@
+/* ============================================================
+   main.css —— 「不选难受的」主样式
+   设计规范：
+   - 主色：蓝色系 #3B82F6（tailwind blue-500）
+   - 风格：轻松简约、留白多、大圆角（12~16px）
+   - 字体：系统默认 sans-serif
+   - 移动端优先：以 375px 宽度为基准，容器最大 640px 居中
+   注释详尽，方便文科背景的作者对照学习。
+   ============================================================ */
+
+/* ---------- 0. 颜色 / 尺寸变量（改这里就能换主题）---------- */
+:root {
+  --blue: #3B82F6;          /* 主色 */
+  --blue-dark: #2563EB;     /* 主色加深（hover / 按下）*/
+  --blue-light: #EFF6FF;    /* 主色的浅色背景 */
+  --blue-soft: #DBEAFE;     /* 更浅一点，用于标签 */
+  --text: #1F2937;          /* 主文字 */
+  --text-soft: #6B7280;     /* 次要文字 */
+  --border: #E5E7EB;        /* 边框灰 */
+  --bg: #F8FAFC;            /* 页面背景 */
+  --white: #FFFFFF;
+  --danger: #EF4444;        /* 踩雷 / 提醒用的红 */
+  --danger-light: #FEF2F2;
+  --radius: 16px;           /* 统一大圆角 */
+  --radius-sm: 12px;
+  --shadow: 0 4px 20px rgba(0, 0, 0, 0.06);
+  --shadow-lg: 0 10px 30px rgba(59, 130, 246, 0.18);
+}
+
+/* ---------- 1. 基础重置 ---------- */
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+html, body {
+  background: var(--bg);
+  color: var(--text);
+  font-family: -apple-system, BlinkMacSystemFont, "PingFang SC",
+               "Microsoft YaHei", "Helvetica Neue", Arial, sans-serif;
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* 应用容器：移动端优先，最大 640px 居中 */
+.app-container {
+  max-width: 640px;
+  margin: 0 auto;
+  min-height: 100vh;
+  padding: 20px 18px 40px;
+}
+
+.loading {
+  text-align: center;
+  color: var(--text-soft);
+  padding-top: 40vh;
+}
+
+.error-box {
+  background: var(--white);
+  border-radius: var(--radius);
+  padding: 28px 22px;
+  margin-top: 20vh;
+  box-shadow: var(--shadow);
+  text-align: center;
+}
+.error-box code {
+  background: var(--blue-light);
+  color: var(--blue-dark);
+  padding: 2px 6px;
+  border-radius: 6px;
+  font-size: 0.9em;
+}
+
+/* ---------- 2. 通用按钮 ---------- */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  border: none;
+  border-radius: var(--radius-sm);
+  font-size: 16px;
+  font-weight: 600;
+  padding: 14px 22px;
+  cursor: pointer;
+  transition: transform 0.12s ease, background 0.2s ease, box-shadow 0.2s ease;
+  font-family: inherit;
+  text-decoration: none;
+}
+.btn:active { transform: scale(0.97); }
+
+.btn-primary {
+  background: var(--blue);
+  color: var(--white);
+}
+.btn-primary:hover { background: var(--blue-dark); }
+.btn-primary:disabled {
+  background: var(--border);
+  color: #9CA3AF;
+  cursor: not-allowed;
+  transform: none;
+}
+
+.btn-lg {
+  width: 100%;
+  padding: 18px;
+  font-size: 18px;
+  box-shadow: var(--shadow-lg);
+}
+
+.btn-ghost {
+  background: var(--white);
+  color: var(--blue-dark);
+  border: 1.5px solid var(--border);
+}
+.btn-ghost:hover { border-color: var(--blue); }
+
+.btn-outline {
+  background: transparent;
+  color: var(--blue-dark);
+  border: 1.5px solid var(--blue);
+}
+.btn-outline:hover { background: var(--blue-light); }
+
+.btn-boss {
+  background: var(--blue-light);
+  color: var(--blue-dark);
+  font-size: 15px;
+  padding: 12px 16px;
+  flex: 1;
+}
+.btn-boss:hover { background: var(--blue-soft); }
+
+.link-btn {
+  background: none;
+  border: none;
+  color: var(--text-soft);
+  font-size: 14px;
+  cursor: pointer;
+  font-family: inherit;
+  padding: 4px 2px;
+}
+.link-btn:hover { color: var(--blue); }
+
+/* ---------- 3. 首页 ---------- */
+.home { display: flex; flex-direction: column; gap: 22px; padding-top: 6vh; }
+
+.home-hero { text-align: center; }
+.home-badge {
+  display: inline-block;
+  background: var(--blue-soft);
+  color: var(--blue-dark);
+  font-size: 13px;
+  font-weight: 600;
+  padding: 5px 14px;
+  border-radius: 999px;
+  margin-bottom: 14px;
+}
+.home-title {
+  font-size: 30px;
+  font-weight: 800;
+  letter-spacing: 0.5px;
+  line-height: 1.35;
+  background: linear-gradient(120deg, var(--blue), #60A5FA);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+.home-subtitle {
+  color: var(--text-soft);
+  font-size: 15px;
+  margin-top: 8px;
+}
+
+.home-card {
+  background: var(--white);
+  border-radius: var(--radius);
+  padding: 22px 20px;
+  box-shadow: var(--shadow);
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  font-size: 15.5px;
+}
+.home-card b { color: var(--blue-dark); }
+
+.home-foot {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  text-align: center;
+  color: var(--text-soft);
+  font-size: 13px;
+  margin-top: 4px;
+}
+
+/* ---------- 4. 答题页 ---------- */
+.quiz { display: flex; flex-direction: column; gap: 18px; }
+
+.quiz-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+.quiz-progress-text { font-size: 14px; color: var(--text-soft); }
+.quiz-progress-text b { color: var(--blue); font-size: 16px; }
+.dim-tag {
+  background: var(--blue-light);
+  color: var(--blue-dark);
+  font-size: 13px;
+  font-weight: 600;
+  padding: 5px 12px;
+  border-radius: 999px;
+  white-space: nowrap;      /* 阶段标签不换行，保持在一行 */
+}
+/* 三阶段各用一种色，让用户直观感受到"进入了不同环节" */
+.dim-tag.phase-screener { background: var(--blue-soft); color: var(--blue-dark); }
+.dim-tag.phase-deep     { background: #FEF3C7; color: #B45309; }   /* 深挖期：暖黄 */
+.dim-tag.phase-tiebreak { background: #EDE9FE; color: #6D28D9; }   /* 决胜期：紫 */
+
+/* 进度条 */
+.progress-bar {
+  height: 8px;
+  background: var(--border);
+  border-radius: 999px;
+  overflow: hidden;
+}
+.progress-fill {
+  height: 100%;
+  background: linear-gradient(90deg, var(--blue), #60A5FA);
+  border-radius: 999px;
+  transition: width 0.3s ease;
+}
+
+.quiz-body { margin-top: 6px; }
+.quiz-type-hint {
+  font-size: 13px;
+  color: var(--text-soft);
+  margin-bottom: 8px;
+}
+.quiz-title {
+  font-size: 22px;
+  font-weight: 700;
+  line-height: 1.45;
+  margin-bottom: 20px;
+}
+
+/* 选项 */
+.options { display: flex; flex-direction: column; gap: 12px; }
+.option {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  width: 100%;
+  min-height: 60px;              /* 移动端点选区域足够大 */
+  background: var(--white);
+  border: 2px solid var(--border);
+  border-radius: var(--radius-sm);
+  padding: 14px 16px;
+  font-size: 16px;
+  text-align: left;
+  cursor: pointer;
+  transition: border-color 0.15s ease, background 0.15s ease, transform 0.1s ease;
+  font-family: inherit;
+  color: var(--text);
+}
+.option:hover { border-color: var(--blue); }
+.option:active { transform: scale(0.99); }
+
+.option-letter {
+  flex-shrink: 0;
+  width: 28px;
+  height: 28px;
+  border-radius: 8px;
+  background: var(--blue-light);
+  color: var(--blue-dark);
+  font-weight: 700;
+  font-size: 14px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.option-label { flex: 1; }
+.option-check {
+  flex-shrink: 0;
+  opacity: 0;
+  color: var(--blue);
+  font-weight: 800;
+  transition: opacity 0.15s ease;
+}
+
+/* 选中态 */
+.option.selected {
+  border-color: var(--blue);
+  background: var(--blue-light);
+}
+.option.selected .option-letter {
+  background: var(--blue);
+  color: var(--white);
+}
+.option.selected .option-check { opacity: 1; }
+
+/* 导航 */
+.quiz-nav {
+  display: flex;
+  gap: 12px;
+  margin-top: 10px;
+}
+.quiz-nav .btn-ghost { flex: 0 0 40%; }
+.quiz-nav .btn-primary { flex: 1; }
+
+/* ---------- 5. 结果页 ---------- */
+.result { display: flex; flex-direction: column; gap: 20px; }
+.result-head { text-align: center; }
+.result-title {
+  font-size: 22px;
+  font-weight: 700;
+  line-height: 1.5;
+  margin-top: 12px;
+}
+/* 结果页顶部的个性化说明句：让用户感到"这测评真的懂我" */
+.result-adaptive-note {
+  margin-top: 14px;
+  padding: 12px 16px;
+  background: var(--blue-light);
+  border-radius: var(--radius-sm);
+  font-size: 14px;
+  line-height: 1.7;
+  color: var(--text-soft);
+  text-align: left;
+}
+.result-adaptive-note b { color: var(--blue-dark); }
+
+.top-cards { display: flex; flex-direction: column; gap: 16px; }
+
+/* 岗位卡片 */
+.job-card {
+  background: var(--white);
+  border-radius: var(--radius);
+  padding: 20px 18px;
+  box-shadow: var(--shadow);
+  border: 1px solid var(--border);
+}
+/* 第 1 名视觉突出：蓝色描边 + 更强阴影 */
+.job-card.rank-1 {
+  border: 2px solid var(--blue);
+  box-shadow: var(--shadow-lg);
+}
+
+.job-card-head {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin-bottom: 12px;
+}
+.rank-num {
+  flex-shrink: 0;
+  width: 40px;
+  height: 40px;
+  border-radius: 12px;
+  background: var(--blue-light);
+  color: var(--blue-dark);
+  font-size: 20px;
+  font-weight: 800;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.rank-1 .rank-num { background: var(--blue); color: var(--white); }
+
+.job-name { font-size: 20px; font-weight: 700; }
+.job-meta { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; margin-top: 4px; }
+.cat-tag {
+  background: var(--blue-soft);
+  color: var(--blue-dark);
+  font-size: 12px;
+  font-weight: 600;
+  padding: 2px 10px;
+  border-radius: 999px;
+}
+.match-level { font-size: 13px; color: var(--text-soft); }
+
+.job-tagline { font-size: 15px; color: var(--text); margin-bottom: 14px; }
+
+/* 关键词标签云 */
+.kw-cloud { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 16px; }
+.kw-tag {
+  background: var(--bg);
+  border: 1px solid var(--border);
+  color: var(--text-soft);
+  font-size: 13px;
+  padding: 5px 12px;
+  border-radius: 999px;
+  cursor: pointer;
+  transition: all 0.15s ease;
+}
+.kw-tag:hover { background: var(--blue-light); color: var(--blue-dark); border-color: var(--blue); }
+
+.job-card-btns { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; }
+.expand-btn { flex-shrink: 0; }
+
+/* 展开详情 */
+.job-detail {
+  margin-top: 16px;
+  padding-top: 16px;
+  border-top: 1px dashed var(--border);
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.detail-row { font-size: 14px; display: flex; flex-direction: column; gap: 2px; }
+.detail-k { color: var(--text-soft); font-size: 12.5px; font-weight: 600; }
+.detail-v { color: var(--text); }
+.dirty-list { padding-left: 20px; color: var(--text); font-size: 14px; }
+.dirty-list li { margin-bottom: 4px; }
+
+/* 踩雷方向 */
+.result-more { display: flex; flex-direction: column; gap: 12px; }
+.bottom-box { display: flex; flex-direction: column; gap: 12px; }
+.bottom-tip { font-size: 14px; color: var(--danger); }
+.bad-card {
+  background: var(--danger-light);
+  border: 1px solid #FECACA;
+  border-radius: var(--radius-sm);
+  padding: 14px 16px;
+}
+.bad-name { font-size: 16px; font-weight: 700; display: flex; align-items: center; gap: 8px; }
+.bad-tagline { font-size: 14px; color: var(--text-soft); margin: 4px 0; }
+.bad-dirty { font-size: 13px; color: var(--text-soft); }
+
+.result-actions { display: flex; gap: 12px; }
+.result-actions .btn { flex: 1; }
+
+/* ---------- 6. 小提示 Toast ---------- */
+.toast {
+  position: fixed;
+  left: 50%;
+  bottom: 32px;
+  transform: translateX(-50%) translateY(20px);
+  background: rgba(31, 41, 55, 0.94);
+  color: #fff;
+  font-size: 14px;
+  padding: 12px 20px;
+  border-radius: 999px;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.25s ease, transform 0.25s ease;
+  z-index: 999;
+  max-width: 90%;
+  text-align: center;
+}
+.toast.show { opacity: 1; transform: translateX(-50%) translateY(0); }
+
+/* ---------- 7. 工具类 & 动画 ---------- */
+.hidden { display: none !important; }
+
+/* 淡入：首页 / 结果页切换 */
+.fade-in { animation: fadeIn 0.25s ease; }
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(8px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* 左右滑入：答题切题 */
+.slide-in { animation: slideIn 0.18s ease; }
+@keyframes slideIn {
+  from { opacity: 0; transform: translateX(16px); }
+  to { opacity: 1; transform: translateX(0); }
+}
+
+/* ---------- 8. 向上适配到桌面 ---------- */
+@media (min-width: 641px) {
+  .app-container { padding: 32px 24px 48px; }
+  .home-title { font-size: 36px; }
+  .quiz-title { font-size: 24px; }
+}
+
+/* ==================== v4.0 新增样式 ==================== */
+
+/* 第 0 阶段（基础题）阶段标签：中性灰绿，区别于后面三阶段 */
+.dim-tag.phase-prerequisite { background: #E7F5EE; color: #0F766E; }
+
+/* 结果页顶部：因基础题被硬过滤的说明条 */
+.excluded-note {
+  margin-top: 12px;
+  padding: 12px 14px;
+  background: #FFF7ED;
+  border: 1px solid #FED7AA;
+  border-radius: 12px;
+  display: flex;
+  gap: 10px;
+  align-items: flex-start;
+  font-size: 13.5px;
+  line-height: 1.6;
+  color: #9A3412;
+  text-align: left;
+}
+.excluded-note .excluded-icon { flex-shrink: 0; font-size: 15px; }
+.excluded-note b { color: #C2410C; }
+
+/* Top3 卡片详情里的气质标签云 */
+.trait-cloud { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 4px; }
+.trait-tag {
+  background: #EEF2FF;
+  color: #4338CA;
+  border: 1px solid #E0E7FF;
+  font-size: 12px;
+  padding: 2px 9px;
+  border-radius: 999px;
+  line-height: 1.7;
+}
+
+/* 失配明细行（为什么推荐它） */
+.breakdown-row .breakdown-v {
+  font-size: 13px;
+  color: var(--text-soft);
+  background: var(--bg);
+  border: 1px dashed var(--border);
+  border-radius: 8px;
+  padding: 7px 10px;
+  margin-top: 3px;
+}
+.breakdown-row .breakdown-v b { color: var(--text); }
+.breakdown-hint { color: var(--text-soft); font-size: 11.5px; margin-left: 4px; }

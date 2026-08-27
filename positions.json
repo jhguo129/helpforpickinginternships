@@ -1,0 +1,1355 @@
+[
+  {
+    "id": "P1",
+    "name": "内容运营",
+    "category": "运营",
+    "tagline": "做选题、写文案、追热点，为内容数据负责",
+    "profile": {
+      "内容偏好": 2,
+      "数据密度": 1,
+      "人际密度": 1,
+      "节奏偏好": 1,
+      "权责偏好": 0
+    },
+    "keywords": [
+      "内容运营",
+      "选题策划",
+      "文案",
+      "爆款",
+      "达人/作者运营",
+      "账号运营",
+      "数据复盘"
+    ],
+    "friendliness": 3,
+    "difficulty": "非常友好，会写 + 基础数据感即可",
+    "company_variants": "字节-内容与合作 / 内容营销运营 / 小红书-内容运营 / 网易-新媒体运营（人间）",
+    "dirty_work": [
+      "刷平台找选题追热点",
+      "反复联系催稿、改稿排版",
+      "每天盯内容数据复盘"
+    ],
+    "bg_requirement": null,
+    "lang_requirement": null,
+    "traits": [
+      "本土",
+      "甲方",
+      "创意型",
+      "快节奏"
+    ]
+  },
+  {
+    "id": "P2",
+    "name": "用户运营 / 社区运营",
+    "category": "运营",
+    "tagline": "招募维护用户与社群，靠活动和话题拉活跃",
+    "profile": {
+      "内容偏好": 1,
+      "数据密度": 1,
+      "人际密度": 2,
+      "节奏偏好": 1,
+      "权责偏好": 1
+    },
+    "keywords": [
+      "用户运营",
+      "社群运营",
+      "社区",
+      "促活",
+      "话题策划",
+      "UGC",
+      "用户增长"
+    ],
+    "friendliness": 3,
+    "difficulty": "友好，会聊天、会组织活动即可",
+    "company_variants": "字节-体育运营（UGC） / 小红书-产品运营 / 社区运营 / 网易-玩家生态运营",
+    "dirty_work": [
+      "长期泡群回消息处理反馈",
+      "节假日大促跟活动",
+      "用户流失时被追问原因"
+    ],
+    "bg_requirement": null,
+    "lang_requirement": null,
+    "traits": [
+      "本土",
+      "甲方",
+      "协调型",
+      "混合"
+    ]
+  },
+  {
+    "id": "P3",
+    "name": "电商运营 / 商家运营",
+    "category": "运营",
+    "tagline": "盯经营数据、推商家渗透，跟大促连轴转",
+    "profile": {
+      "内容偏好": 0,
+      "数据密度": 2,
+      "人际密度": 1,
+      "节奏偏好": 2,
+      "权责偏好": 1
+    },
+    "keywords": [
+      "电商运营",
+      "商家运营",
+      "GMV",
+      "大促",
+      "转化率",
+      "经营看板",
+      "选品"
+    ],
+    "friendliness": 2,
+    "difficulty": "中等，需吃透 Excel 与业务指标",
+    "company_variants": "字节-产品运营（抖音电商） / 商家服务运营（TikTok Shop） / 小红书-电商商家平台 / 买手策略运营 / 网易-严选电商",
+    "dirty_work": [
+      "反复拉数据搭报表",
+      "对接大量商家答疑",
+      "大促连轴跟排期、核对口径"
+    ],
+    "bg_requirement": null,
+    "lang_requirement": null,
+    "traits": [
+      "本土",
+      "甲方",
+      "分析型",
+      "快节奏"
+    ]
+  },
+  {
+    "id": "P4",
+    "name": "活动运营",
+    "category": "运营",
+    "tagline": "从策划到落地做线上线下活动并复盘效果",
+    "profile": {
+      "内容偏好": 1,
+      "数据密度": 1,
+      "人际密度": 1,
+      "节奏偏好": 2,
+      "权责偏好": 0
+    },
+    "keywords": [
+      "活动运营",
+      "活动策划",
+      "S 级活动",
+      "资源位",
+      "落地执行",
+      "复盘",
+      "玩法设计"
+    ],
+    "friendliness": 3,
+    "difficulty": "友好，策划 + 执行力 + 细心",
+    "company_variants": "字节-商家激励活动运营 / 小红书-社区活动 / 活动运营 / 网易-UGC 活动运营",
+    "dirty_work": [
+      "上线前熬排期与物料",
+      "现场执行盯全流程",
+      "活动后连夜出复盘"
+    ],
+    "bg_requirement": null,
+    "lang_requirement": null,
+    "traits": [
+      "本土",
+      "甲方",
+      "协调型",
+      "快节奏"
+    ]
+  },
+  {
+    "id": "P5",
+    "name": "直播运营",
+    "category": "运营",
+    "tagline": "策划直播玩法、孵化主播，跟播盯场做数据",
+    "profile": {
+      "内容偏好": 1,
+      "数据密度": 1,
+      "人际密度": 2,
+      "节奏偏好": 2,
+      "权责偏好": 1
+    },
+    "keywords": [
+      "直播运营",
+      "主播孵化",
+      "开播",
+      "直播玩法",
+      "促活激励",
+      "直播数据",
+      "PUGC"
+    ],
+    "friendliness": 3,
+    "difficulty": "友好，懂直播生态，作息偏晚",
+    "company_variants": "小红书-互动直播运营 / 游戏直播 / 字节-直播运营 / 网易-直播内容运营",
+    "dirty_work": [
+      "跟播盯场、作息不规律",
+      "反复建联安抚主播",
+      "效果差时被追指标"
+    ],
+    "bg_requirement": null,
+    "lang_requirement": null,
+    "traits": [
+      "本土",
+      "甲方",
+      "协调型",
+      "快节奏"
+    ]
+  },
+  {
+    "id": "P6",
+    "name": "创作者 / 达人运营",
+    "category": "运营",
+    "tagline": "建联维护达人买手，做内容指导与激励",
+    "profile": {
+      "内容偏好": 1,
+      "数据密度": 1,
+      "人际密度": 2,
+      "节奏偏好": 1,
+      "权责偏好": 1
+    },
+    "keywords": [
+      "达人运营",
+      "创作者运营",
+      "建联",
+      "KOL",
+      "MCN",
+      "买手",
+      "激励体系"
+    ],
+    "friendliness": 3,
+    "difficulty": "友好，外向、会经营关系是核心",
+    "company_variants": "字节-达人营销运营（剪映） / 小红书-创作者运营 / 买手 / 蒲公英渠道 / 网易-社媒达人拓展",
+    "dirty_work": [
+      "每天大量一对一沟通催更",
+      "维护达人情绪与关系",
+      "达人产能不达标时承压"
+    ],
+    "bg_requirement": null,
+    "lang_requirement": null,
+    "traits": [
+      "本土",
+      "甲方",
+      "协调型",
+      "混合"
+    ]
+  },
+  {
+    "id": "P7",
+    "name": "策略运营 / 数据运营",
+    "category": "运营",
+    "tagline": "用数据和研究提炼策略并推动落地",
+    "profile": {
+      "内容偏好": -1,
+      "数据密度": 2,
+      "人际密度": 0,
+      "节奏偏好": 0,
+      "权责偏好": 2
+    },
+    "keywords": [
+      "策略运营",
+      "数据分析",
+      "行业研究",
+      "指标体系",
+      "归因",
+      "可视化",
+      "SQL"
+    ],
+    "friendliness": 2,
+    "difficulty": "中等，需较强数据与逻辑",
+    "company_variants": "字节-广告策略运营 / 战略运营 / 小红书-平台专家（数据） / 网易-精细化运营",
+    "dirty_work": [
+      "长时间数据清洗、搭看板",
+      "反复改研究结论 PPT",
+      "策略上线后被追效果"
+    ],
+    "bg_requirement": null,
+    "lang_requirement": null,
+    "traits": [
+      "本土",
+      "甲方",
+      "分析型",
+      "决策型"
+    ]
+  },
+  {
+    "id": "P8",
+    "name": "内容审核 / 内容治理",
+    "category": "运营",
+    "tagline": "处理内容版权投诉，维护规则与治理报表",
+    "profile": {
+      "内容偏好": 0,
+      "数据密度": 1,
+      "人际密度": -1,
+      "节奏偏好": -1,
+      "权责偏好": -1
+    },
+    "keywords": [
+      "内容审核",
+      "内容治理",
+      "社区治理",
+      "版权/维权",
+      "SOP",
+      "投诉处理",
+      "数据统计"
+    ],
+    "friendliness": 3,
+    "difficulty": "友好，细心 + 规则意识即可",
+    "company_variants": "小红书-审核策略 / 文化运营 / 海外社区治理 / 网易-版权运营 / 字节-内容安全策略",
+    "dirty_work": [
+      "每天审大量内容易疲劳",
+      "重复处理投诉工单",
+      "灰色案例反复判定"
+    ],
+    "bg_requirement": null,
+    "lang_requirement": null,
+    "traits": [
+      "本土",
+      "甲方",
+      "执行型",
+      "慢节奏"
+    ]
+  },
+  {
+    "id": "P9",
+    "name": "C 端 / 社区产品经理",
+    "category": "产品",
+    "tagline": "做需求调研写 PRD，推动产品迭代上线",
+    "profile": {
+      "内容偏好": -1,
+      "数据密度": 1,
+      "人际密度": 1,
+      "节奏偏好": 1,
+      "权责偏好": 2
+    },
+    "keywords": [
+      "产品经理",
+      "PRD",
+      "原型",
+      "需求分析",
+      "竞品分析",
+      "用户研究",
+      "数据验证"
+    ],
+    "friendliness": 2,
+    "difficulty": "中等，社区 / 内容向可做，AI 向需补技术",
+    "company_variants": "小红书-产品经理（社区治理 / 活动 / AI 发布） / 网易-产品 / AI 产品策划 / 字节-产品",
+    "dirty_work": [
+      "反复写改 PRD、对齐需求",
+      "跨研发 / 运营协调排期",
+      "被临时需求打断"
+    ],
+    "bg_requirement": null,
+    "lang_requirement": null,
+    "traits": [
+      "本土",
+      "甲方",
+      "决策型",
+      "混合"
+    ]
+  },
+  {
+    "id": "P10",
+    "name": "商业化 / 广告产品经理",
+    "category": "产品",
+    "tagline": "搭营销广告产品能力，盯漏斗与转化",
+    "profile": {
+      "内容偏好": -1,
+      "数据密度": 2,
+      "人际密度": 1,
+      "节奏偏好": 1,
+      "权责偏好": 2
+    },
+    "keywords": [
+      "广告产品",
+      "商业化",
+      "投放",
+      "转化漏斗",
+      "SQL",
+      "数据可视化",
+      "用户增长"
+    ],
+    "friendliness": 2,
+    "difficulty": "中等偏高，数据门槛明显",
+    "company_variants": "字节-预算产品经理（Pangle） / AI 产品（星图） / 小红书-用增营销 / 种草广告产品 / 网易-商业化产品",
+    "dirty_work": [
+      "反复排查数据问题",
+      "给销售培训答疑、处理投放 case",
+      "被业务和研发两头夹"
+    ],
+    "bg_requirement": null,
+    "lang_requirement": null,
+    "traits": [
+      "本土",
+      "甲方",
+      "分析型",
+      "决策型"
+    ]
+  },
+  {
+    "id": "P11",
+    "name": "数据 / 商业分析",
+    "category": "产品",
+    "tagline": "取数拆解指标波动，做经营分析给建议",
+    "profile": {
+      "内容偏好": -2,
+      "数据密度": 2,
+      "人际密度": -1,
+      "节奏偏好": 0,
+      "权责偏好": 0
+    },
+    "keywords": [
+      "商业分析",
+      "数据分析",
+      "指标体系",
+      "经营分析",
+      "Excel",
+      "SQL",
+      "看板"
+    ],
+    "friendliness": 2,
+    "difficulty": "中等，Excel + 基础 SQL 是硬门槛",
+    "company_variants": "字节-商业分析（GBS） / 小红书-平台专家（数据分析） / 网易-经营 / 数据分析",
+    "dirty_work": [
+      "大量取数、核对口径",
+      "反复响应临时数据需求",
+      "数据异常时深夜下钻"
+    ],
+    "bg_requirement": null,
+    "lang_requirement": null,
+    "traits": [
+      "本土",
+      "甲方",
+      "分析型",
+      "慢节奏"
+    ]
+  },
+  {
+    "id": "P12",
+    "name": "品牌营销 / 整合营销",
+    "category": "市场传播",
+    "tagline": "做品牌传播与创意策划，跟传播节奏",
+    "profile": {
+      "内容偏好": 2,
+      "数据密度": 1,
+      "人际密度": 1,
+      "节奏偏好": 0,
+      "权责偏好": 1
+    },
+    "keywords": [
+      "品牌营销",
+      "整合营销",
+      "传播",
+      "消费者洞察",
+      "创意策划",
+      "campaign",
+      "复盘"
+    ],
+    "friendliness": 3,
+    "difficulty": "友好，会写会策划、懂消费者",
+    "company_variants": "字节-品牌营销 / 整合营销 / 小红书-电商营销（营销策划） / 网易-内容传播 / 游戏营销",
+    "dirty_work": [
+      "反复写改方案与物料",
+      "做大量监测与信息整理",
+      "配合大促赶传播节点"
+    ],
+    "bg_requirement": null,
+    "lang_requirement": null,
+    "traits": [
+      "外企&本土通用",
+      "甲方",
+      "创意型",
+      "混合"
+    ]
+  },
+  {
+    "id": "P13",
+    "name": "公关 / 传播 / 舆情",
+    "category": "市场传播",
+    "tagline": "写稿件维护媒体 KOL，盯舆情随时响应",
+    "profile": {
+      "内容偏好": 2,
+      "数据密度": -1,
+      "人际密度": 2,
+      "节奏偏好": 1,
+      "权责偏好": 0
+    },
+    "keywords": [
+      "公关",
+      "PR",
+      "传播",
+      "舆情监测",
+      "媒体资源",
+      "KOL",
+      "稿件"
+    ],
+    "friendliness": 3,
+    "difficulty": "友好，中文 / 新闻功底强者顺手",
+    "company_variants": "字节-整合营销（PR / 舆情） / 网易-内容传播 / 小红书-品牌对外传播",
+    "dirty_work": [
+      "盯舆情随时待命",
+      "反复改稿对口径",
+      "突发事件加班响应"
+    ],
+    "bg_requirement": null,
+    "lang_requirement": null,
+    "traits": [
+      "外企&本土通用",
+      "甲方",
+      "创意型",
+      "快节奏"
+    ]
+  },
+  {
+    "id": "P14",
+    "name": "市场活动 / 会展执行",
+    "category": "市场传播",
+    "tagline": "筹备落地线下展会活动，现场统筹执行",
+    "profile": {
+      "内容偏好": 1,
+      "数据密度": 0,
+      "人际密度": 1,
+      "节奏偏好": 2,
+      "权责偏好": -1
+    },
+    "keywords": [
+      "市场活动",
+      "会展",
+      "线下执行",
+      "物料",
+      "现场支持",
+      "活动统筹",
+      "复盘"
+    ],
+    "friendliness": 3,
+    "difficulty": "友好，能张罗、能扛现场",
+    "company_variants": "字节-线下展会 / 营销活动筹备 / 网易-玩家生态线下活动 / 小红书-马路生活节等 IP 活动",
+    "dirty_work": [
+      "现场搬运布置、长时间站场",
+      "反复对接供应商与物料",
+      "临时状况救火"
+    ],
+    "bg_requirement": null,
+    "lang_requirement": null,
+    "traits": [
+      "本土",
+      "甲方",
+      "协调型",
+      "快节奏"
+    ]
+  },
+  {
+    "id": "P15",
+    "name": "商务拓展 BD / 渠道",
+    "category": "商务销售",
+    "tagline": "陌生建联拓资源，谈合作并推动落地",
+    "profile": {
+      "内容偏好": -1,
+      "数据密度": -1,
+      "人际密度": 2,
+      "节奏偏好": 1,
+      "权责偏好": 1
+    },
+    "keywords": [
+      "BD",
+      "商务拓展",
+      "渠道",
+      "合作洽谈",
+      "资源拓展",
+      "代理商",
+      "KOL"
+    ],
+    "friendliness": 3,
+    "difficulty": "友好，敢聊敢谈、脸皮厚是关键",
+    "company_variants": "字节-商务运营（机构 BD） / 小红书-蒲公英渠道 / 代理合作 / 网易-海外商务",
+    "dirty_work": [
+      "大量陌生建联被拒",
+      "反复跟合作方拉扯条款",
+      "合作卡壳时反复推进"
+    ],
+    "bg_requirement": null,
+    "lang_requirement": null,
+    "traits": [
+      "本土",
+      "甲方",
+      "销售型",
+      "混合"
+    ]
+  },
+  {
+    "id": "P16",
+    "name": "销售 / KA 大客户",
+    "category": "商务销售",
+    "tagline": "对接 KA 客户做商业化，背业绩指标",
+    "profile": {
+      "内容偏好": -1,
+      "数据密度": 1,
+      "人际密度": 2,
+      "节奏偏好": 1,
+      "权责偏好": 2
+    },
+    "keywords": [
+      "行业销售",
+      "KA",
+      "大客户",
+      "商业化",
+      "营销解决方案",
+      "结案",
+      "业绩"
+    ],
+    "friendliness": 2,
+    "difficulty": "中等，沟通为核心但需 Excel / PPT",
+    "company_variants": "小红书-行业销售（KA） / 字节-行业销售 / 网易-销售",
+    "dirty_work": [
+      "背业绩数字压力",
+      "反复做客户材料与结案",
+      "被客户临时需求牵动"
+    ],
+    "bg_requirement": null,
+    "lang_requirement": null,
+    "traits": [
+      "本土",
+      "甲方",
+      "销售型",
+      "决策型"
+    ]
+  },
+  {
+    "id": "P17",
+    "name": "销售运营 / 销售支持",
+    "category": "商务销售",
+    "tagline": "做业绩看板与报表，支撑销售团队",
+    "profile": {
+      "内容偏好": -1,
+      "数据密度": 2,
+      "人际密度": 0,
+      "节奏偏好": 0,
+      "权责偏好": -1
+    },
+    "keywords": [
+      "销售支持",
+      "销售运营",
+      "业绩看板",
+      "数据统计",
+      "会议纪要",
+      "客户信息",
+      "CRM"
+    ],
+    "friendliness": 2,
+    "difficulty": "中等，偏事务性，Excel 熟练即可",
+    "company_variants": "字节-行业销售支持（飞书） / 小红书-广告业务支持 / 网易-商务助理",
+    "dirty_work": [
+      "反复做报表和数据统计",
+      "整理大量会议纪要",
+      "月底赶业绩汇总"
+    ],
+    "bg_requirement": null,
+    "lang_requirement": null,
+    "traits": [
+      "本土",
+      "甲方",
+      "执行型",
+      "分析型"
+    ]
+  },
+  {
+    "id": "P18",
+    "name": "人力资源 / 招聘",
+    "category": "职能支持",
+    "tagline": "筛简历约面试、寻访人才，跑招聘流程",
+    "profile": {
+      "内容偏好": -1,
+      "数据密度": 0,
+      "人际密度": 2,
+      "节奏偏好": 0,
+      "权责偏好": 0
+    },
+    "keywords": [
+      "招聘",
+      "HR",
+      "简历筛选",
+      "人才 Mapping",
+      "寻访",
+      "面试协调",
+      "人才库"
+    ],
+    "friendliness": 3,
+    "difficulty": "非常友好，会沟通、细心即可",
+    "company_variants": "字节-招聘 / 小红书-HR / 招聘 / 网易-HR",
+    "dirty_work": [
+      "每天翻大量简历、冷启动触达",
+      "反复约面协调时间",
+      "被鸽面 / 拒 offer、追指标"
+    ],
+    "bg_requirement": null,
+    "lang_requirement": null,
+    "traits": [
+      "外企&本土通用",
+      "甲方",
+      "协调型",
+      "慢节奏"
+    ]
+  },
+  {
+    "id": "P19",
+    "name": "培训 / 组织发展",
+    "category": "职能支持",
+    "tagline": "策划运营培训项目，做课程设计与落地",
+    "profile": {
+      "内容偏好": 1,
+      "数据密度": 0,
+      "人际密度": 1,
+      "节奏偏好": 0,
+      "权责偏好": 0
+    },
+    "keywords": [
+      "培训运营",
+      "组织发展",
+      "人才发展",
+      "TD/OD",
+      "课程设计",
+      "复盘",
+      "学习平台"
+    ],
+    "friendliness": 3,
+    "difficulty": "友好，会策划、会写、会做 PPT 即可",
+    "company_variants": "字节-培训 / 组织效能 / 小红书-培训运营 / 人才发展 / 网易-组织 / 培训",
+    "dirty_work": [
+      "培训现场做助教与杂务",
+      "反复排课件与物料",
+      "活动后连夜复盘"
+    ],
+    "bg_requirement": null,
+    "lang_requirement": null,
+    "traits": [
+      "本土",
+      "甲方",
+      "协调型",
+      "慢节奏"
+    ]
+  },
+  {
+    "id": "P20",
+    "name": "法务 / 合规",
+    "category": "职能支持",
+    "tagline": "支持合规运营，核查风险维护政策文档",
+    "profile": {
+      "内容偏好": -2,
+      "数据密度": 2,
+      "人际密度": -1,
+      "节奏偏好": -1,
+      "权责偏好": 0
+    },
+    "keywords": [
+      "合规",
+      "法务",
+      "AML",
+      "风控",
+      "监控规则",
+      "政策",
+      "知识产权"
+    ],
+    "friendliness": 2,
+    "difficulty": "中等，法学背景友好但需补数据",
+    "company_variants": "字节-AML 合规分析（Global Payment） / 网易-版权 / 合规 / 小红书-合规 / 治理",
+    "dirty_work": [
+      "反复核查交易与案例",
+      "维护冗长政策文档",
+      "规则调整时逐条比对"
+    ],
+    "bg_requirement": "hard_law",
+    "lang_requirement": null,
+    "traits": [
+      "外企&本土通用",
+      "甲方",
+      "分析型",
+      "慢节奏"
+    ]
+  },
+  {
+    "id": "P21",
+    "name": "商务助理 / 采购 / 行政支持",
+    "category": "职能支持",
+    "tagline": "对接供应商跑合同流程，做跨部门协调",
+    "profile": {
+      "内容偏好": -2,
+      "数据密度": 1,
+      "人际密度": 1,
+      "节奏偏好": 0,
+      "权责偏好": -2
+    },
+    "keywords": [
+      "商务助理",
+      "采购",
+      "供应商管理",
+      "合同",
+      "流程对接",
+      "行政",
+      "协调"
+    ],
+    "friendliness": 3,
+    "difficulty": "友好，细心、会协调、Excel 熟练即可",
+    "company_variants": "网易-游戏美术商务助理 / 字节-采购 / 行政支持 / 小红书-流程运营管理",
+    "dirty_work": [
+      "处理大量合同与打款流程",
+      "反复催供应商与内部审批",
+      "跨部门夹在中间协调"
+    ],
+    "bg_requirement": null,
+    "lang_requirement": null,
+    "traits": [
+      "本土",
+      "甲方",
+      "工具人型",
+      "慢节奏"
+    ]
+  },
+  {
+    "id": "P22",
+    "name": "本地化 / 国际化运营",
+    "category": "国际化",
+    "tagline": "维护海外 SOP 与本地化，跨区拉齐执行",
+    "profile": {
+      "内容偏好": 1,
+      "数据密度": 0,
+      "人际密度": 1,
+      "节奏偏好": 0,
+      "权责偏好": -1
+    },
+    "keywords": [
+      "本地化",
+      "国际化",
+      "海外运营",
+      "跨境",
+      "TikTok Shop",
+      "SOP",
+      "多语种"
+    ],
+    "friendliness": 3,
+    "difficulty": "友好，外语好的文科生优势极大",
+    "company_variants": "字节-本地化项目 / LATAM 商家服务（TikTok Shop） / 小红书-海外社区治理 / 海外商业化 / 网易-海外商务 / 发行",
+    "dirty_work": [
+      "跨时区开会、作息乱",
+      "反复维护多语言文档",
+      "处理跨区信息差与对齐"
+    ],
+    "bg_requirement": null,
+    "lang_requirement": null,
+    "traits": [
+      "外企&本土通用",
+      "甲方",
+      "协调型",
+      "出海为主"
+    ]
+  },
+  {
+    "id": "P23",
+    "name": "项目管理",
+    "category": "项目管理",
+    "tagline": "定计划催进度、协调各方推进项目落地",
+    "profile": {
+      "内容偏好": -1,
+      "数据密度": 0,
+      "人际密度": 2,
+      "节奏偏好": 0,
+      "权责偏好": 2
+    },
+    "keywords": [
+      "项目管理",
+      "PM",
+      "进度跟踪",
+      "计划",
+      "协调",
+      "流程优化",
+      "里程碑"
+    ],
+    "friendliness": 3,
+    "difficulty": "友好，会协调、能推进，不要求写代码",
+    "company_variants": "网易-项目管理（雷火） / 字节-项目 / 需求管理 / 小红书-流程运营管理",
+    "dirty_work": [
+      "反复催各方进度",
+      "协调冲突与背锅风险",
+      "项目延期时承压"
+    ],
+    "bg_requirement": null,
+    "lang_requirement": null,
+    "traits": [
+      "本土",
+      "甲方",
+      "协调型",
+      "决策型"
+    ]
+  },
+  {
+    "id": "P24",
+    "name": "渠道营销 (Trade Marketing)",
+    "category": "市场传播",
+    "tagline": "管货架堆头做渠道活动，连接品牌与销售",
+    "profile": {
+      "内容偏好": 0,
+      "数据密度": 1,
+      "人际密度": 1,
+      "节奏偏好": 1,
+      "权责偏好": 0
+    },
+    "keywords": [
+      "Trade Marketing",
+      "渠道营销",
+      "POSM",
+      "货架陈列",
+      "堆头",
+      "门店执行",
+      "促销活动",
+      "联合生意计划"
+    ],
+    "friendliness": 3,
+    "difficulty": "细心 + 会协调、能跑现场门店，Excel/PPT 熟练即可",
+    "company_variants": "L'Oréal: Trade Marketing Intern / 渠道营销 / P&G: CBD Trade / Unilever: CD 客户发展 / 玛氏: Trade Marketing",
+    "dirty_work": [
+      "陪销售拜访 KA、现场调货架陈列和堆头",
+      "促销季紧急协调门店赠品、POSM 到货",
+      "反复更新月度执行指南、追踪门店库存"
+    ],
+    "bg_requirement": null,
+    "lang_requirement": "english_speaking",
+    "traits": [
+      "外企",
+      "甲方",
+      "协调型",
+      "混合"
+    ]
+  },
+  {
+    "id": "P25",
+    "name": "外企mkt & 电商 (Digital & E-Commerce)",
+    "category": "市场传播",
+    "tagline": "运营品牌线上阵地，玩转 KOL 与电商 campaign",
+    "profile": {
+      "内容偏好": 1,
+      "数据密度": 1,
+      "人际密度": 1,
+      "节奏偏好": 1,
+      "权责偏好": 0
+    },
+    "keywords": [
+      "数字营销",
+      "电商",
+      "OBM",
+      "e-marketing",
+      "KOL/KOC",
+      "天猫旗舰店",
+      "投放数据",
+      "campaign"
+    ],
+    "friendliness": 3,
+    "difficulty": "懂 social + 电商 + 基础投放数据，数字原住民友好",
+    "company_variants": "L'Oréal: 数字营销/电商实习(Digital & E-Commerce/OBM) / 天猫旗舰店 e-marketing / 雅诗兰黛: Online / 联合利华: D2C 数字营销",
+    "dirty_work": [
+      "大促(双十一/超品日) campaign 连轴转",
+      "反复审 KOL/KOC 文案视频、对接 agency",
+      "每天盯投放和电商数据，出日报月报"
+    ],
+    "bg_requirement": null,
+    "lang_requirement": "english_speaking",
+    "traits": [
+      "外企",
+      "甲方",
+      "创意型",
+      "快节奏"
+    ]
+  },
+  {
+    "id": "P26",
+    "name": "海外 GTM (Go-To-Market)",
+    "category": "市场传播",
+    "tagline": "操盘新品海外上市，定价渠道传播全案",
+    "profile": {
+      "内容偏好": 0,
+      "数据密度": 2,
+      "人际密度": 1,
+      "节奏偏好": 1,
+      "权责偏好": 1
+    },
+    "keywords": [
+      "GTM",
+      "新品上市",
+      "市场调研",
+      "竞品分析",
+      "定价策略",
+      "渠道策略",
+      "促销计划",
+      "跨部门协作"
+    ],
+    "friendliness": 2,
+    "difficulty": "英语 + 数据分析 + 跨部门协调，综合要求较高",
+    "company_variants": "Anker: GTM 实习生(影音/Appliances/IOT安防母婴/拉美) / 大疆: 产品市场 / 传音: 海外产品营销 / 石头科技: 海外 GTM",
+    "dirty_work": [
+      "反复做竞品分析和市场调研报告",
+      "追研发/供应链/销售的项目进度、催各方",
+      "上市节点前赶方案、开会到深夜"
+    ],
+    "bg_requirement": null,
+    "lang_requirement": "english_speaking",
+    "traits": [
+      "出海为主",
+      "甲方",
+      "分析型",
+      "决策型"
+    ]
+  },
+  {
+    "id": "P27",
+    "name": "海外 KOL / 达人 BD (Influencer)",
+    "category": "市场传播",
+    "tagline": "海外网红资源开发，做 YouTube/TikTok 达人合作",
+    "profile": {
+      "内容偏好": 1,
+      "数据密度": 1,
+      "人际密度": 2,
+      "节奏偏好": 1,
+      "权责偏好": 0
+    },
+    "keywords": [
+      "海外 KOL",
+      "达人 BD",
+      "Influencer",
+      "YouTube",
+      "TikTok",
+      "Instagram",
+      "达人资源库",
+      "寄样/内容审核"
+    ],
+    "friendliness": 3,
+    "difficulty": "英语 + 外向会建联 + 网感，社媒重度用户友好",
+    "company_variants": "Anker: tiktok 达人 BD 实习生 / 海外品牌营销(网红方向) / TikTok: 达人运营 / 大疆: 海外 KOL / SHEIN: 红人营销",
+    "dirty_work": [
+      "大量陌生私信邀约达人、常被已读不回",
+      "追达人寄样、脚本、发布排期，跨时区催",
+      "逐个回收播放/互动/GMV 数据做复盘"
+    ],
+    "bg_requirement": null,
+    "lang_requirement": "english_speaking",
+    "traits": [
+      "出海为主",
+      "甲方",
+      "销售型",
+      "协调型"
+    ]
+  },
+  {
+    "id": "P28",
+    "name": "广告公司 / 客户执行（AE）",
+    "category": "广告公司",
+    "tagline": "夹在品牌客户与创意团队之间，传 brief、追进度、改物料",
+    "profile": {
+      "内容偏好": 0,
+      "数据密度": -1,
+      "人际密度": 2,
+      "节奏偏好": 1,
+      "权责偏好": -1
+    },
+    "keywords": [
+      "AE",
+      "客户执行",
+      "Account Executive",
+      "brief",
+      "4A",
+      "提案",
+      "结案报告",
+      "客户对接",
+      "项目进度"
+    ],
+    "friendliness": 3,
+    "difficulty": "基本无难度，可能考察英文水平，不卡学历、不卡垂直经历",
+    "company_variants": "奥美 / 电通 / 群邑 / 阳狮 / 蓝色光标 / WPP 客户执行 AE / Account Executive 实习生",
+    "dirty_work": [
+      "给创意/美术下 brief、反复改提案 PPT，物料常改到第十版",
+      "夹在品牌客户和创意团队中间传话，需求被两头质疑",
+      "客户自己也说不清想要什么，方案反复推翻重来",
+      "缺乏系统培训、广告黑话多，靠自己在小红书自学"
+    ],
+    "bg_requirement": null,
+    "lang_requirement": null,
+    "traits": [
+      "外企&本土通用",
+      "乙方",
+      "协调型",
+      "快节奏"
+    ]
+  },
+  {
+    "id": "P29",
+    "name": "广告公司公关（PR）",
+    "category": "广告公司",
+    "tagline": "写新闻稿做媒体沟通，跑竞品分析与样品寄送",
+    "profile": {
+      "内容偏好": 1,
+      "数据密度": 0,
+      "人际密度": 1,
+      "节奏偏好": 0,
+      "权责偏好": -1
+    },
+    "keywords": [
+      "公关",
+      "PR",
+      "新闻稿",
+      "媒体沟通",
+      "竞品分析",
+      "舆情监测",
+      "样品寄送",
+      "传播"
+    ],
+    "friendliness": 3,
+    "difficulty": "基本无难度，可能考察英文水平，不卡学历、不卡垂直经历",
+    "company_variants": "奥美公关 / 蓝色光标 / 爱德曼 Edelman / 万博宣伟 / 罗德公关 / 电通公关 PR 实习生 / 公关助理",
+    "dirty_work": [
+      "翻译英文新闻稿、整理媒体通稿",
+      "写竞品分析报告、监测行业舆情",
+      "去仓库跑腿、给媒体和 KOL 寄送样品"
+    ],
+    "bg_requirement": null,
+    "lang_requirement": null,
+    "traits": [
+      "外企&本土通用",
+      "乙方",
+      "创意型",
+      "混合"
+    ]
+  },
+  {
+    "id": "P30",
+    "name": "银行营业部 / 客户经理实习",
+    "category": "商务销售",
+    "tagline": "在营业部做客户对接与柜面支持，背存款理财 KPI",
+    "profile": {
+      "内容偏好": -1,
+      "数据密度": 0,
+      "人际密度": 1,
+      "节奏偏好": -1,
+      "权责偏好": -1
+    },
+    "keywords": [
+      "银行",
+      "营业部",
+      "客户经理",
+      "柜台",
+      "KPI 存款",
+      "理财",
+      "开卡",
+      "双录"
+    ],
+    "friendliness": 3,
+    "difficulty": "低，靠关系或明确岗位说明较易进入，成长空间受限",
+    "company_variants": "工商银行 / 建设银行 / 中国银行 / 招商银行 / 平安银行 客户经理实习生 / 营业部实习生",
+    "dirty_work": [
+      "大量打印装订盖章、扫描凭证",
+      "帮领导写思想汇报 / 党建材料",
+      "陪营业厅老年客户排队解释业务",
+      "月末冲存款指标压力大"
+    ],
+    "bg_requirement": "soft_business",
+    "lang_requirement": null,
+    "traits": [
+      "本土",
+      "甲方",
+      "工具人型",
+      "慢节奏"
+    ]
+  },
+  {
+    "id": "P31",
+    "name": "四大 / 会计师事务所 审计实习",
+    "category": "职能支持",
+    "tagline": "做审计底稿、贴数据核对科目，跟 Peak Season 连轴转",
+    "profile": {
+      "内容偏好": -1,
+      "数据密度": 2,
+      "人际密度": 0,
+      "节奏偏好": 1,
+      "权责偏好": -1
+    },
+    "keywords": [
+      "审计",
+      "底稿",
+      "三张表",
+      "Excel",
+      "VLOOKUP",
+      "Peak Season",
+      "Client",
+      "Big 4",
+      "CPA"
+    ],
+    "friendliness": 2,
+    "difficulty": "中，需要背 Excel 快捷键、熟悉三张表基本科目",
+    "company_variants": "PwC / Deloitte / EY / KPMG / BDO / 立信 审计实习生 / Audit Intern / AC (Audit Consultant)",
+    "dirty_work": [
+      "通宵做底稿、贴数据、核对科目",
+      "Peak Season（1-4 月）连续加班到凌晨",
+      "客户驻场需要出差",
+      "邮件抄送格式与礼仪的隐性规则多"
+    ],
+    "bg_requirement": "hard_business",
+    "lang_requirement": null,
+    "traits": [
+      "外企&本土通用",
+      "乙方",
+      "分析型",
+      "快节奏"
+    ]
+  },
+  {
+    "id": "P32",
+    "name": "卖方研究所 / 证券研究实习",
+    "category": "产品",
+    "tagline": "扒数据写研究报告，24h stand by 等 mentor 反馈",
+    "profile": {
+      "内容偏好": 2,
+      "数据密度": 2,
+      "人际密度": 0,
+      "节奏偏好": 1,
+      "权责偏好": 0
+    },
+    "keywords": [
+      "研究报告",
+      "行业研究",
+      "深度报告",
+      "路演",
+      "财务模型",
+      "Wind",
+      "Bloomberg",
+      "可比公司分析"
+    ],
+    "friendliness": 2,
+    "difficulty": "中高，需要写作能力 + 财务基础 + 行业知识",
+    "company_variants": "中金公司 / 中信证券 / 华泰证券 / 国泰君安 / 高盛 / 摩根士丹利 研究所实习生 / Research Analyst Intern",
+    "dirty_work": [
+      "24h stand by 等 mentor 反馈、凌晨改报告",
+      "从 Wind/Bloomberg 扒数据做行业跟踪表",
+      "出差参加公司调研、写调研纪要",
+      "帮 mentor 做路演 PPT 材料"
+    ],
+    "bg_requirement": "hard_business",
+    "lang_requirement": null,
+    "traits": [
+      "本土",
+      "乙方",
+      "分析型",
+      "混合"
+    ]
+  },
+  {
+    "id": "P33",
+    "name": "投行 IBD 实习",
+    "category": "产品",
+    "tagline": "做财务建模与 Pitch Book，项目地驻场打杂",
+    "profile": {
+      "内容偏好": 1,
+      "数据密度": 2,
+      "人际密度": 1,
+      "节奏偏好": 2,
+      "权责偏好": 0
+    },
+    "keywords": [
+      "投行",
+      "IBD",
+      "财务建模",
+      "DCF",
+      "可比公司",
+      "IPO",
+      "并购",
+      "Pitch Book",
+      "招股书"
+    ],
+    "friendliness": 2,
+    "difficulty": "高，讲究 prestige，需要目标院校、GPA 与财务功底",
+    "company_variants": "中金 / 中信 / 中信建投 / 高盛 / 摩根士丹利 / 摩根大通 IBD 实习生 / Investment Banking Analyst Intern",
+    "dirty_work": [
+      "打流水、贴发票、修打印机",
+      "项目地驻场，偏僻酒店住半年",
+      "通宵改 Pitch Book PPT 到早上 5 点",
+      "面试考报表勾稽、科目变动、估值方法"
+    ],
+    "bg_requirement": "hard_business",
+    "lang_requirement": null,
+    "traits": [
+      "外企&本土通用",
+      "乙方",
+      "分析型",
+      "快节奏"
+    ]
+  },
+  {
+    "id": "P34",
+    "name": "PE / VC 私募股权 / 风险投资实习",
+    "category": "产品",
+    "tagline": "靠 Networking 拿实习，做行业研究与投资备忘录",
+    "profile": {
+      "内容偏好": 1,
+      "数据密度": 2,
+      "人际密度": 1,
+      "节奏偏好": 0,
+      "权责偏好": 1
+    },
+    "keywords": [
+      "PE",
+      "VC",
+      "投资",
+      "Networking",
+      "Deal Sourcing",
+      "DD",
+      "行业研究",
+      "投资备忘录",
+      "被投企业"
+    ],
+    "friendliness": 3,
+    "difficulty": "极高，Networking 门槛比技能门槛更高",
+    "company_variants": "红杉资本 / IDG / 高瓴 / 华平 / 黑石 / KKR / 经纬创投 投资实习生 / Investment Analyst Intern",
+    "dirty_work": [
+      "主动加校友微信、约 coffee chat 做 Networking",
+      "Big Name 实习靠师兄师姐代代相传推荐",
+      "做行业地图、访谈行业专家写纪要",
+      "实习结束通常没有留用机会，需重新找工作"
+    ],
+    "bg_requirement": "hard_business",
+    "lang_requirement": null,
+    "traits": [
+      "外企&本土通用",
+      "甲方",
+      "分析型",
+      "决策型"
+    ]
+  },
+  {
+    "id": "P35",
+    "name": "基金公司 / 主观研究实习",
+    "category": "产品",
+    "tagline": "覆盖行业公司写研报，为基金经理决策服务",
+    "profile": {
+      "内容偏好": 2,
+      "数据密度": 2,
+      "人际密度": 0,
+      "节奏偏好": 0,
+      "权责偏好": 1
+    },
+    "keywords": [
+      "基金",
+      "买方研究",
+      "行业覆盖",
+      "公司调研",
+      "投资逻辑",
+      "财报点评",
+      "路演",
+      "卖方对接"
+    ],
+    "friendliness": 2,
+    "difficulty": "高，需要投资逻辑训练 + 行业知识",
+    "company_variants": "易方达 / 华夏基金 / 嘉实基金 / 汇添富 / 睿远基金 / 兴证全球 买方研究员实习生 / Equity Research Intern",
+    "dirty_work": [
+      "每周跟踪覆盖公司季报、行业数据",
+      "一天参加 5-6 场卖方路演",
+      "帮基金经理准备晨会材料",
+      "与卖方研究员建立关系、接收买方“领导”称呼"
+    ],
+    "bg_requirement": "hard_business",
+    "lang_requirement": null,
+    "traits": [
+      "本土",
+      "甲方",
+      "分析型",
+      "慢节奏"
+    ]
+  }
+]

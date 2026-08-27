@@ -1,0 +1,2317 @@
+[
+  {
+    "id": "B01",
+    "type": "single",
+    "phase": "prerequisite",
+    "dimension": "所学专业",
+    "title": "答题之前，我们先来了解一下你所学的专业属于哪种",
+    "options": [
+      {
+        "label": "商科（金融/会计/经济/管理等）",
+        "effects": {
+          "unlock_bg_hard": true,
+          "hard_filter_bg": [
+            "hard_law"
+          ]
+        }
+      },
+      {
+        "label": "艺术类（设计/传媒/美术/影视等）",
+        "effects": {
+          "hard_filter_bg": [
+            "hard_business",
+            "soft_business",
+            "hard_law"
+          ],
+          "hint": "已为你解锁广告/创意类岗位偏好"
+        }
+      },
+      {
+        "label": "文史哲（中文/历史/哲学/新闻/外语等）",
+        "effects": {
+          "hard_filter_bg": [
+            "hard_business",
+            "hard_law"
+          ],
+          "soft_penalty_bg": {
+            "soft_business": 5
+          }
+        }
+      },
+      {
+        "label": "其他（社科等）",
+        "effects": {
+          "hard_filter_bg": [
+            "hard_business",
+            "hard_law"
+          ],
+          "soft_penalty_bg": {
+            "soft_business": 3
+          }
+        }
+      },
+      {
+        "label": "法学相关（法学/法硕等）",
+        "effects": {
+          "unlock_bg_law": true,
+          "soft_penalty_bg": {
+            "soft_business": 3
+          },
+          "hard_filter_bg": [
+            "hard_business"
+          ],
+          "hint": "已为你解锁法务/合规相关岗位"
+        }
+      }
+    ]
+  },
+  {
+    "id": "B02",
+    "type": "single",
+    "phase": "prerequisite",
+    "dimension": "语言技能",
+    "title": "你的语言水平是",
+    "options": [
+      {
+        "label": "我的英文水平可能不足以支撑我混过实习",
+        "effects": {
+          "english_penalty": 5
+        }
+      },
+      {
+        "label": "英语还行，字面沟通没问题",
+        "effects": {
+          "english_penalty": 2
+        }
+      },
+      {
+        "label": "可以英文口语交流",
+        "effects": {}
+      },
+      {
+        "label": "我学小语种的",
+        "effects": {
+          "minor_lang": true
+        }
+      }
+    ]
+  },
+  {
+    "id": "Q1",
+    "type": "single",
+    "phase": "screener",
+    "dimension": "内容偏好",
+    "title": "如果以下工作内容成为你的日常，你最不能忍哪个？",
+    "options": [
+      {
+        "label": "一条短视频脚本被反复打回、改到第 20 版",
+        "penalty": {
+          "内容偏好": 3,
+          "数据密度": 0,
+          "人际密度": 0,
+          "节奏偏好": 0,
+          "权责偏好": 0
+        }
+      },
+      {
+        "label": "每天刷平台找选题、追热点追到手软",
+        "penalty": {
+          "内容偏好": 2,
+          "数据密度": 0,
+          "人际密度": 0,
+          "节奏偏好": 1,
+          "权责偏好": 0
+        }
+      },
+      {
+        "label": "挨个私信催 10 个达人交稿",
+        "penalty": {
+          "内容偏好": 0,
+          "数据密度": 0,
+          "人际密度": 3,
+          "节奏偏好": 0,
+          "权责偏好": 0
+        }
+      },
+      {
+        "label": "每天重复拉取数据做表格",
+        "penalty": {
+          "内容偏好": 0,
+          "数据密度": 3,
+          "人际密度": 0,
+          "节奏偏好": 0,
+          "权责偏好": 0
+        }
+      }
+    ]
+  },
+  {
+    "id": "Q6",
+    "type": "single",
+    "phase": "screener",
+    "dimension": "数据密度",
+    "title": "哪种 dirty work 最劝退你？",
+    "options": [
+      {
+        "label": "每周把业绩拉成 Excel 透视表和看板",
+        "penalty": {
+          "内容偏好": 0,
+          "数据密度": 3,
+          "人际密度": 0,
+          "节奏偏好": 0,
+          "权责偏好": 0
+        }
+      },
+      {
+        "label": "反复核对口径、一个数错了全表重来",
+        "penalty": {
+          "内容偏好": 0,
+          "数据密度": 3,
+          "人际密度": 0,
+          "节奏偏好": 0,
+          "权责偏好": 0
+        }
+      },
+      {
+        "label": "现场盯活动、搬物料站一整天",
+        "penalty": {
+          "内容偏好": 0,
+          "数据密度": 0,
+          "人际密度": 1,
+          "节奏偏好": 2,
+          "权责偏好": 0
+        }
+      },
+      {
+        "label": "给一堆陌生商家答疑、被追着解决问题",
+        "penalty": {
+          "内容偏好": 0,
+          "数据密度": 0,
+          "人际密度": 3,
+          "节奏偏好": 0,
+          "权责偏好": 0
+        }
+      }
+    ]
+  },
+  {
+    "id": "Q7",
+    "type": "single",
+    "phase": "screener",
+    "dimension": "人际密度",
+    "title": "以下“跟人打交道”的活，你最受不了？",
+    "options": [
+      {
+        "label": "每天 cold call 20 个陌生客户",
+        "penalty": {
+          "内容偏好": 0,
+          "数据密度": 0,
+          "人际密度": 3,
+          "节奏偏好": 0,
+          "权责偏好": 0
+        }
+      },
+      {
+        "label": "追着 10 个 KOL / 达人谈合作、催进度",
+        "penalty": {
+          "内容偏好": 0,
+          "数据密度": 0,
+          "人际密度": 3,
+          "节奏偏好": 0,
+          "权责偏好": 0
+        }
+      },
+      {
+        "label": "求合作部门给资源 / 给数据，被已读不回",
+        "penalty": {
+          "内容偏好": 0,
+          "数据密度": 0,
+          "人际密度": 2,
+          "节奏偏好": 1,
+          "权责偏好": 0
+        }
+      },
+      {
+        "label": "被当作工具人，基本没有和人沟通的机会，电脑一开就是干",
+        "penalty": {
+          "内容偏好": 0,
+          "数据密度": 0,
+          "人际密度": 1,
+          "节奏偏好": 0,
+          "权责偏好": 2
+        }
+      }
+    ]
+  },
+  {
+    "id": "Q10",
+    "type": "single",
+    "phase": "screener",
+    "dimension": "节奏偏好",
+    "title": "以下的工作节奏，哪个最让你崩溃？",
+    "options": [
+      {
+        "label": "大促连续一周连轴转、随时救火",
+        "penalty": {
+          "内容偏好": 0,
+          "数据密度": 0,
+          "人际密度": 0,
+          "节奏偏好": 3,
+          "权责偏好": 0
+        }
+      },
+      {
+        "label": "每天被几十条碎片沟通消息打断",
+        "penalty": {
+          "内容偏好": 0,
+          "数据密度": 0,
+          "人际密度": 0,
+          "节奏偏好": 3,
+          "权责偏好": 0
+        }
+      },
+      {
+        "label": "一天要产出好几条内容物料",
+        "penalty": {
+          "内容偏好": 2,
+          "数据密度": 0,
+          "人际密度": 0,
+          "节奏偏好": 1,
+          "权责偏好": 0
+        }
+      },
+      {
+        "label": "背着当日转化指标、时刻看数据",
+        "penalty": {
+          "内容偏好": 0,
+          "数据密度": 2,
+          "人际密度": 0,
+          "节奏偏好": 0,
+          "权责偏好": 1
+        }
+      }
+    ]
+  },
+  {
+    "id": "Q13",
+    "type": "single",
+    "phase": "screener",
+    "dimension": "权责偏好",
+    "title": "以下“压力 / 责任”类日常，你最不能忍哪个？",
+    "options": [
+      {
+        "label": "只是实习生，但出了问题也要被写进复盘文档担责",
+        "penalty": {
+          "内容偏好": 0,
+          "数据密度": 0,
+          "人际密度": 0,
+          "节奏偏好": 0,
+          "权责偏好": 3
+        }
+      },
+      {
+        "label": "需求天天变，要自己判断、自己拍板",
+        "penalty": {
+          "内容偏好": 0,
+          "数据密度": 0,
+          "人际密度": 0,
+          "节奏偏好": 0,
+          "权责偏好": 3
+        }
+      },
+      {
+        "label": "入职无交接，完全用脸 landing，学习全靠看遗留文档",
+        "penalty": {
+          "内容偏好": 0,
+          "数据密度": 0,
+          "人际密度": 0,
+          "节奏偏好": 1,
+          "权责偏好": 2
+        }
+      },
+      {
+        "label": "每天当工具人，接触不到核心业务",
+        "penalty": {
+          "内容偏好": 0,
+          "数据密度": 0,
+          "人际密度": 1,
+          "节奏偏好": 0,
+          "权责偏好": 2
+        }
+      }
+    ]
+  },
+  {
+    "id": "D01",
+    "type": "single",
+    "phase": "deep",
+    "dimension": "内容偏好",
+    "distinguishes": [
+      "P1",
+      "P2",
+      "P5",
+      "P32",
+      "P35",
+      "P34",
+      "P28",
+      "P12",
+      "P13",
+      "P29"
+    ],
+    "title": "如果你的主要输出是文字 / 内容，哪种最让你崩溃？",
+    "options": [
+      {
+        "label": "短视频脚本改到第 20 版、每条都要卡时长和转场",
+        "position_penalty": {
+          "P1": 3,
+          "P2": 3,
+          "P5": 1
+        }
+      },
+      {
+        "label": "5000 字财经研报要标注每个数据源、脚注字体都要抠",
+        "position_penalty": {
+          "P32": 3,
+          "P35": 3,
+          "P34": 2
+        }
+      },
+      {
+        "label": "TVC 广告脚本被客户毙 30 次、还要重新想 slogan",
+        "position_penalty": {
+          "P28": 3,
+          "P12": 3
+        }
+      },
+      {
+        "label": "品牌新闻稿要过法务 + 公关 + 品牌三道审批",
+        "position_penalty": {
+          "P13": 3,
+          "P29": 3
+        }
+      }
+    ]
+  },
+  {
+    "id": "D02",
+    "type": "single",
+    "phase": "deep",
+    "dimension": "内容偏好",
+    "distinguishes": [
+      "P1",
+      "P2",
+      "P25",
+      "P27",
+      "P6",
+      "P5",
+      "P22",
+      "P8"
+    ],
+    "title": "下面哪种“内容日更”最先把你榨干？",
+    "options": [
+      {
+        "label": "小红书 / 公众号账号日更原创、灵感被榨干",
+        "position_penalty": {
+          "P1": 3,
+          "P2": 2
+        }
+      },
+      {
+        "label": "每天审 KOL/KOC 文案视频、对接 agency 改到过审",
+        "position_penalty": {
+          "P25": 3,
+          "P27": 2
+        }
+      },
+      {
+        "label": "帮达人一条条改脚本、给创作建议还要哄情绪",
+        "position_penalty": {
+          "P6": 3,
+          "P5": 2
+        }
+      },
+      {
+        "label": "把品牌内容 / SOP 本地化成多语种、逐条校对措辞",
+        "position_penalty": {
+          "P22": 3,
+          "P8": 2
+        }
+      }
+    ]
+  },
+  {
+    "id": "D03",
+    "type": "single",
+    "phase": "deep",
+    "dimension": "内容偏好",
+    "distinguishes": [
+      "P12",
+      "P28",
+      "P1",
+      "P13",
+      "P5",
+      "P6",
+      "P32",
+      "P35",
+      "P34"
+    ],
+    "title": "哪种“创意脑暴”的活最让你想逃？",
+    "options": [
+      {
+        "label": "给整合营销 campaign 憋 10 个大创意和 slogan、脑暴到没词",
+        "position_penalty": {
+          "P12": 3,
+          "P28": 2
+        }
+      },
+      {
+        "label": "追热点蹭节点，当天赶出一条借势稿 / 短视频",
+        "position_penalty": {
+          "P1": 3,
+          "P13": 2
+        }
+      },
+      {
+        "label": "直播话术 / 脚本当晚赶出、跟播还要临场救场",
+        "position_penalty": {
+          "P5": 3,
+          "P6": 2
+        }
+      },
+      {
+        "label": "研报里的行业逻辑和投资故事反复打磨措辞",
+        "position_penalty": {
+          "P32": 3,
+          "P35": 2,
+          "P34": 1
+        }
+      }
+    ]
+  },
+  {
+    "id": "D04",
+    "type": "single",
+    "phase": "deep",
+    "dimension": "内容偏好",
+    "distinguishes": [
+      "P4",
+      "P14",
+      "P28",
+      "P13",
+      "P29",
+      "P19",
+      "P22",
+      "P9",
+      "P10"
+    ],
+    "title": "以下“笔杆子”苦差事，哪个你最不能忍？",
+    "options": [
+      {
+        "label": "一场活动 / campaign 结束连夜写复盘稿和结案 PPT",
+        "position_penalty": {
+          "P4": 3,
+          "P14": 2,
+          "P28": 1
+        }
+      },
+      {
+        "label": "舆情 / 危机声明反复改口径、字字斟酌怕捅娄子",
+        "position_penalty": {
+          "P13": 3,
+          "P29": 2
+        }
+      },
+      {
+        "label": "培训课件 / SOP 文档排版抠到细节、逐字校对",
+        "position_penalty": {
+          "P19": 3,
+          "P22": 2
+        }
+      },
+      {
+        "label": "PRD / 需求文档反复写改、还要跟各方对齐",
+        "position_penalty": {
+          "P9": 3,
+          "P10": 2
+        }
+      }
+    ]
+  },
+  {
+    "id": "D05",
+    "type": "single",
+    "phase": "deep",
+    "dimension": "内容偏好",
+    "distinguishes": [
+      "P28",
+      "P29",
+      "P12",
+      "P25",
+      "P32",
+      "P35",
+      "P33",
+      "P17",
+      "P16"
+    ],
+    "title": "哪种“为别人做嫁衣”的内容活最劝退你？",
+    "options": [
+      {
+        "label": "作为乙方给甲方改提案 PPT、物料改到第十版还被打回",
+        "position_penalty": {
+          "P28": 3,
+          "P29": 2
+        }
+      },
+      {
+        "label": "作为甲方写 brief 等乙方交稿、再挑刺让他们重做",
+        "position_penalty": {
+          "P12": 3,
+          "P25": 2
+        }
+      },
+      {
+        "label": "帮 mentor 做路演 PPT / 晨会材料、24h stand by 等反馈",
+        "position_penalty": {
+          "P32": 3,
+          "P35": 3,
+          "P33": 1
+        }
+      },
+      {
+        "label": "给销售团队做业绩看板和结案材料、随叫随取",
+        "position_penalty": {
+          "P17": 3,
+          "P16": 1
+        }
+      }
+    ]
+  },
+  {
+    "id": "D06",
+    "type": "single",
+    "phase": "deep",
+    "dimension": "内容偏好",
+    "distinguishes": [
+      "P1",
+      "P5",
+      "P3",
+      "P25",
+      "P18",
+      "P19",
+      "P26",
+      "P34"
+    ],
+    "title": "如果每天都要产出一种东西，你最不想做哪种？",
+    "options": [
+      {
+        "label": "短视频脚本 / 分镜，反复卡时长卡转场",
+        "position_penalty": {
+          "P1": 3,
+          "P5": 2
+        }
+      },
+      {
+        "label": "电商详情页 / 种草笔记文案，配合大促连轴上新",
+        "position_penalty": {
+          "P3": 2,
+          "P25": 3
+        }
+      },
+      {
+        "label": "招聘 JD / 人才盘点报告 / 沟通话术",
+        "position_penalty": {
+          "P18": 3,
+          "P19": 1
+        }
+      },
+      {
+        "label": "竞品分析 / 行业地图，扒一堆资料写成报告",
+        "position_penalty": {
+          "P26": 3,
+          "P34": 2
+        }
+      }
+    ]
+  },
+  {
+    "id": "D07",
+    "type": "single",
+    "phase": "deep",
+    "dimension": "内容偏好",
+    "distinguishes": [
+      "P8",
+      "P2",
+      "P20",
+      "P10",
+      "P27",
+      "P6",
+      "P32",
+      "P29",
+      "P13"
+    ],
+    "title": "哪种“内容审核 / 把关”的活最让你窒息？",
+    "options": [
+      {
+        "label": "每天审大量 UGC 内容 / 评论、判定违规灰色案例",
+        "position_penalty": {
+          "P8": 3,
+          "P2": 1
+        }
+      },
+      {
+        "label": "审广告物料合规、逐字过法务红线",
+        "position_penalty": {
+          "P20": 3,
+          "P10": 1
+        }
+      },
+      {
+        "label": "帮达人 / 主播审脚本、盯发布排期跨时区催",
+        "position_penalty": {
+          "P27": 3,
+          "P6": 2
+        }
+      },
+      {
+        "label": "校对研报 / 新闻稿每个数字和措辞、错一个字出大事",
+        "position_penalty": {
+          "P32": 2,
+          "P29": 2,
+          "P13": 1
+        }
+      }
+    ]
+  },
+  {
+    "id": "D08",
+    "type": "single",
+    "phase": "deep",
+    "dimension": "数据密度",
+    "distinguishes": [
+      "P3",
+      "P17",
+      "P11",
+      "P10",
+      "P9",
+      "P31",
+      "P33",
+      "P34",
+      "P35",
+      "P20"
+    ],
+    "title": "哪种“和数字死磕”的日常最让你想辞职？",
+    "options": [
+      {
+        "label": "每周拉 GMV 透视表、更新经营看板",
+        "position_penalty": {
+          "P3": 3,
+          "P17": 2
+        }
+      },
+      {
+        "label": "用 SQL/BI 取数、埋点校验、深夜下钻对齐",
+        "position_penalty": {
+          "P11": 3,
+          "P10": 2,
+          "P9": 1
+        }
+      },
+      {
+        "label": "通宵做审计底稿、贴数据核对三张表科目",
+        "position_penalty": {
+          "P31": 3,
+          "P20": 1
+        }
+      },
+      {
+        "label": "从 Wind/Bloomberg 扒数据搭财务模型 / 估值",
+        "position_penalty": {
+          "P33": 3,
+          "P34": 2,
+          "P35": 1
+        }
+      }
+    ]
+  },
+  {
+    "id": "D09",
+    "type": "single",
+    "phase": "deep",
+    "dimension": "数据密度",
+    "distinguishes": [
+      "P3",
+      "P7",
+      "P9",
+      "P10",
+      "P35",
+      "P32",
+      "P20",
+      "P31"
+    ],
+    "title": "以下“量化考核”的活，你最不能接受哪种？",
+    "options": [
+      {
+        "label": "每天盯 DAU / 转化率 / 留存，掉了就要查原因",
+        "position_penalty": {
+          "P3": 3,
+          "P7": 2
+        }
+      },
+      {
+        "label": "做 A/B 实验、算显著性、反复验证策略效果",
+        "position_penalty": {
+          "P9": 2,
+          "P10": 3
+        }
+      },
+      {
+        "label": "每周跟踪覆盖公司季报、更新行业数据表",
+        "position_penalty": {
+          "P35": 3,
+          "P32": 2
+        }
+      },
+      {
+        "label": "核查交易 / 合规案例、逐条比对规则找异常",
+        "position_penalty": {
+          "P20": 3,
+          "P31": 1
+        }
+      }
+    ]
+  },
+  {
+    "id": "D10",
+    "type": "single",
+    "phase": "deep",
+    "dimension": "数据密度",
+    "distinguishes": [
+      "P17",
+      "P11",
+      "P3",
+      "P5",
+      "P32",
+      "P35",
+      "P33",
+      "P26",
+      "P24",
+      "P12"
+    ],
+    "title": "哪种“交数据作业”的方式最让你想逃？",
+    "options": [
+      {
+        "label": "每天发业绩日报、附一堆截图，随叫随取临时数",
+        "position_penalty": {
+          "P17": 3,
+          "P11": 2
+        }
+      },
+      {
+        "label": "大促期反复拉转化数据、死盯实时看板",
+        "position_penalty": {
+          "P3": 3,
+          "P5": 2
+        }
+      },
+      {
+        "label": "把研究结论做成数据 PPT、24h 待命等 mentor 改",
+        "position_penalty": {
+          "P32": 3,
+          "P35": 2,
+          "P33": 1
+        }
+      },
+      {
+        "label": "做消费者定量问卷 / 市场调研，跑交叉分析出报告",
+        "position_penalty": {
+          "P26": 3,
+          "P24": 2,
+          "P12": 1
+        }
+      }
+    ]
+  },
+  {
+    "id": "D11",
+    "type": "single",
+    "phase": "deep",
+    "dimension": "数据密度",
+    "distinguishes": [
+      "P3",
+      "P7",
+      "P11",
+      "P24",
+      "P25",
+      "P33",
+      "P34",
+      "P31",
+      "P20"
+    ],
+    "title": "同样是数据活，哪种“画风”最让你窒息？",
+    "options": [
+      {
+        "label": "本土互联网：当天要结果，老板半夜问为什么数据掉了",
+        "position_penalty": {
+          "P3": 3,
+          "P7": 2,
+          "P11": 1
+        }
+      },
+      {
+        "label": "外企：季度 business review，把数据做成精致 PPT 讲 story",
+        "position_penalty": {
+          "P24": 3,
+          "P25": 2
+        }
+      },
+      {
+        "label": "金融：Excel 建模拉勾稽关系、一个假设错满盘皆输",
+        "position_penalty": {
+          "P33": 3,
+          "P34": 2
+        }
+      },
+      {
+        "label": "审计 / 合规：底稿函证核对，格式和留痕规矩一堆",
+        "position_penalty": {
+          "P31": 3,
+          "P20": 2
+        }
+      }
+    ]
+  },
+  {
+    "id": "D12",
+    "type": "single",
+    "phase": "deep",
+    "dimension": "数据密度",
+    "distinguishes": [
+      "P17",
+      "P16",
+      "P3",
+      "P6",
+      "P11",
+      "P7",
+      "P32",
+      "P34",
+      "P35"
+    ],
+    "title": "哪种“离不开 Excel”的活最先让你崩溃？",
+    "options": [
+      {
+        "label": "做销售业绩看板、天天更新数字追进度",
+        "position_penalty": {
+          "P17": 3,
+          "P16": 2
+        }
+      },
+      {
+        "label": "商家经营数据反复拉、搭报表还要给商家答疑",
+        "position_penalty": {
+          "P3": 3,
+          "P6": 1
+        }
+      },
+      {
+        "label": "拆 KPI 成子指标逐个盯、做经营分析给建议",
+        "position_penalty": {
+          "P11": 3,
+          "P7": 2
+        }
+      },
+      {
+        "label": "财报点评 / 可比公司分析、拉一堆估值倍数",
+        "position_penalty": {
+          "P32": 2,
+          "P34": 2,
+          "P35": 2
+        }
+      }
+    ]
+  },
+  {
+    "id": "D13",
+    "type": "single",
+    "phase": "deep",
+    "dimension": "数据密度",
+    "distinguishes": [
+      "P3",
+      "P16",
+      "P30",
+      "P10",
+      "P7",
+      "P34",
+      "P35",
+      "P31",
+      "P32"
+    ],
+    "title": "以下“数据责任”处境，哪个最让你难受？",
+    "options": [
+      {
+        "label": "数据不好看要背指标、被老板追问为什么",
+        "position_penalty": {
+          "P3": 2,
+          "P16": 2,
+          "P30": 2
+        }
+      },
+      {
+        "label": "决定投放百万预算，数据押对押错都算你",
+        "position_penalty": {
+          "P10": 3,
+          "P7": 2
+        }
+      },
+      {
+        "label": "投资备忘录里的数字 / 假设要对 LP 负责",
+        "position_penalty": {
+          "P34": 3,
+          "P35": 2
+        }
+      },
+      {
+        "label": "底稿 / 研报数据出错要背锅、影响出具意见",
+        "position_penalty": {
+          "P31": 3,
+          "P32": 2
+        }
+      }
+    ]
+  },
+  {
+    "id": "D14",
+    "type": "single",
+    "phase": "deep",
+    "dimension": "数据密度",
+    "distinguishes": [
+      "P11",
+      "P7",
+      "P21",
+      "P30",
+      "P31",
+      "P17",
+      "P16",
+      "P27",
+      "P6"
+    ],
+    "title": "哪种“数据搬运工”的活最没意思？",
+    "options": [
+      {
+        "label": "反复响应临时取数需求、当人肉查询机",
+        "position_penalty": {
+          "P11": 3,
+          "P7": 1
+        }
+      },
+      {
+        "label": "把凭证 / 合同 / 发票扫描录入、核对台账流水",
+        "position_penalty": {
+          "P21": 3,
+          "P30": 2,
+          "P31": 1
+        }
+      },
+      {
+        "label": "手动更新 CRM 客户信息和业绩汇总表、月底赶",
+        "position_penalty": {
+          "P17": 3,
+          "P16": 1
+        }
+      },
+      {
+        "label": "每天更新达人 / KOL 资源库、回收播放互动数据",
+        "position_penalty": {
+          "P27": 3,
+          "P6": 2
+        }
+      }
+    ]
+  },
+  {
+    "id": "D15",
+    "type": "single",
+    "phase": "deep",
+    "dimension": "数据密度",
+    "distinguishes": [
+      "P3",
+      "P4",
+      "P7",
+      "P11",
+      "P9",
+      "P33",
+      "P34",
+      "P35",
+      "P32",
+      "P31",
+      "P20"
+    ],
+    "title": "以下“数据密集型”岗位画像，哪个你最想避开？",
+    "options": [
+      {
+        "label": "一整天泡在业务看板里、盯经营指标做复盘",
+        "position_penalty": {
+          "P3": 3,
+          "P4": 2,
+          "P7": 1
+        }
+      },
+      {
+        "label": "数据 / 商分：SQL 取数搭指标体系，几乎不社交",
+        "position_penalty": {
+          "P11": 3,
+          "P9": 1
+        }
+      },
+      {
+        "label": "金融民工：建模、扒财报、做估值到凌晨",
+        "position_penalty": {
+          "P33": 3,
+          "P34": 2,
+          "P35": 1,
+          "P32": 1
+        }
+      },
+      {
+        "label": "会计 / 合规：底稿、勾稽、逐条核规则",
+        "position_penalty": {
+          "P31": 3,
+          "P20": 2
+        }
+      }
+    ]
+  },
+  {
+    "id": "D16",
+    "type": "single",
+    "phase": "deep",
+    "dimension": "人际密度",
+    "distinguishes": [
+      "P16",
+      "P30",
+      "P15",
+      "P6",
+      "P27",
+      "P23",
+      "P9",
+      "P21",
+      "P28",
+      "P29"
+    ],
+    "title": "哪种“天天求人 / 被人求”的活最受不了？",
+    "options": [
+      {
+        "label": "每天 cold call 陌生客户 / 上门拜访、被拒到麻木",
+        "position_penalty": {
+          "P16": 3,
+          "P30": 2,
+          "P15": 2
+        }
+      },
+      {
+        "label": "追一堆 KOL / 达人催更、寄样、哄情绪",
+        "position_penalty": {
+          "P6": 3,
+          "P27": 3
+        }
+      },
+      {
+        "label": "跨部门催进度当夹心饼干、求人给资源被已读不回",
+        "position_penalty": {
+          "P23": 3,
+          "P9": 2,
+          "P21": 1
+        }
+      },
+      {
+        "label": "作为乙方伺候甲方一堆人、现场被质疑还要改需求",
+        "position_penalty": {
+          "P28": 3,
+          "P29": 2
+        }
+      }
+    ]
+  },
+  {
+    "id": "D17",
+    "type": "single",
+    "phase": "deep",
+    "dimension": "人际密度",
+    "distinguishes": [
+      "P15",
+      "P16",
+      "P28",
+      "P29",
+      "P24",
+      "P34",
+      "P32",
+      "P35",
+      "P2",
+      "P5"
+    ],
+    "title": "以下“高频对外”场景，哪个最让你想逃？",
+    "options": [
+      {
+        "label": "在谈判桌跟合作方拉扯条款、反复被放鸽子还得跟",
+        "position_penalty": {
+          "P15": 3,
+          "P16": 2
+        }
+      },
+      {
+        "label": "向甲方 / 客户现场汇报提案、被一群人挑刺",
+        "position_penalty": {
+          "P28": 3,
+          "P29": 2,
+          "P24": 1
+        }
+      },
+      {
+        "label": "一天参加 5-6 场路演 / coffee chat 做 networking",
+        "position_penalty": {
+          "P34": 3,
+          "P32": 2,
+          "P35": 2
+        }
+      },
+      {
+        "label": "泡用户群 / 社区随时回上百条消息、处理反馈",
+        "position_penalty": {
+          "P2": 3,
+          "P5": 1
+        }
+      }
+    ]
+  },
+  {
+    "id": "D18",
+    "type": "single",
+    "phase": "deep",
+    "dimension": "人际密度",
+    "distinguishes": [
+      "P6",
+      "P5",
+      "P27",
+      "P13",
+      "P29",
+      "P30",
+      "P21",
+      "P16",
+      "P28"
+    ],
+    "title": "哪种“关系维护”最让你心累？",
+    "options": [
+      {
+        "label": "长期一对一维护达人 / 主播、催更还要稳住情绪",
+        "position_penalty": {
+          "P6": 3,
+          "P5": 2,
+          "P27": 1
+        }
+      },
+      {
+        "label": "维护媒体 / KOL 关系、常年请客送样陪聊",
+        "position_penalty": {
+          "P13": 3,
+          "P29": 2
+        }
+      },
+      {
+        "label": "陪营业厅老年客户排队解释业务、帮领导写材料",
+        "position_penalty": {
+          "P30": 3,
+          "P21": 2
+        }
+      },
+      {
+        "label": "服务 KA 大客户、随时接客户临时需求电话",
+        "position_penalty": {
+          "P16": 3,
+          "P28": 1
+        }
+      }
+    ]
+  },
+  {
+    "id": "D19",
+    "type": "single",
+    "phase": "deep",
+    "dimension": "人际密度",
+    "distinguishes": [
+      "P18",
+      "P15",
+      "P3",
+      "P6",
+      "P14",
+      "P4",
+      "P22",
+      "P26",
+      "P27"
+    ],
+    "title": "以下“对人”的活，哪个你最不想做？",
+    "options": [
+      {
+        "label": "每天翻简历冷启动触达候选人、约面还被鸽",
+        "position_penalty": {
+          "P18": 3,
+          "P15": 1
+        }
+      },
+      {
+        "label": "给一堆陌生商家答疑、被追着解决问题",
+        "position_penalty": {
+          "P3": 3,
+          "P6": 1
+        }
+      },
+      {
+        "label": "组织 200 人线下活动、现场协调一堆供应商",
+        "position_penalty": {
+          "P14": 3,
+          "P4": 2
+        }
+      },
+      {
+        "label": "跨时区跟海外团队 / 客户对齐、半夜开会拉齐信息差",
+        "position_penalty": {
+          "P22": 3,
+          "P26": 2,
+          "P27": 1
+        }
+      }
+    ]
+  },
+  {
+    "id": "D20",
+    "type": "single",
+    "phase": "deep",
+    "dimension": "人际密度",
+    "distinguishes": [
+      "P23",
+      "P9",
+      "P24",
+      "P26",
+      "P22",
+      "P28",
+      "P29",
+      "P16",
+      "P15",
+      "P30"
+    ],
+    "title": "同样是“跟人打交道”，哪种最让你窒息？",
+    "options": [
+      {
+        "label": "本土大厂：无数对齐会、拉群 @ 人、还要向上管理汇报",
+        "position_penalty": {
+          "P23": 3,
+          "P9": 2
+        }
+      },
+      {
+        "label": "外企：全英文邮件 / 电话会跟外籍老板和总部对接",
+        "position_penalty": {
+          "P24": 3,
+          "P26": 2,
+          "P22": 1
+        }
+      },
+      {
+        "label": "乙方广告公司：伺候甲方、加班陪客户改到满意",
+        "position_penalty": {
+          "P28": 3,
+          "P29": 2
+        }
+      },
+      {
+        "label": "销售一线：背着指标陌生开发、酒桌应酬维护客情",
+        "position_penalty": {
+          "P16": 3,
+          "P15": 2,
+          "P30": 1
+        }
+      }
+    ]
+  },
+  {
+    "id": "D21",
+    "type": "single",
+    "phase": "deep",
+    "dimension": "人际密度",
+    "distinguishes": [
+      "P17",
+      "P10",
+      "P19",
+      "P21",
+      "P23",
+      "P35",
+      "P32",
+      "P27",
+      "P6"
+    ],
+    "title": "哪种“沟通密集”的日常最劝退你？",
+    "options": [
+      {
+        "label": "给销售 / 商家做培训答疑、处理一堆 case",
+        "position_penalty": {
+          "P17": 2,
+          "P10": 2,
+          "P19": 1
+        }
+      },
+      {
+        "label": "反复催供应商和内部审批、跟流程当协调员",
+        "position_penalty": {
+          "P21": 3,
+          "P23": 2
+        }
+      },
+      {
+        "label": "帮基金经理准备晨会、跟一堆卖方对接接收路演",
+        "position_penalty": {
+          "P35": 3,
+          "P32": 1
+        }
+      },
+      {
+        "label": "邀约海外达人陌生私信、跨时区催脚本和发布",
+        "position_penalty": {
+          "P27": 3,
+          "P6": 1
+        }
+      }
+    ]
+  },
+  {
+    "id": "D22",
+    "type": "single",
+    "phase": "deep",
+    "dimension": "人际密度",
+    "distinguishes": [
+      "P16",
+      "P15",
+      "P30",
+      "P6",
+      "P27",
+      "P23",
+      "P21",
+      "P14",
+      "P13",
+      "P28",
+      "P29"
+    ],
+    "title": "以下“社交属性拉满”的岗位画像，哪个你最想避开？",
+    "options": [
+      {
+        "label": "销售 / BD：靠嘴吃饭、背客户关系和业绩",
+        "position_penalty": {
+          "P16": 3,
+          "P15": 2,
+          "P30": 1
+        }
+      },
+      {
+        "label": "达人 / 网红运营：常年泡在建联催更里",
+        "position_penalty": {
+          "P6": 3,
+          "P27": 2
+        }
+      },
+      {
+        "label": "项目 / 协调岗：当润滑剂，谁都要哄谁都得罪不起",
+        "position_penalty": {
+          "P23": 3,
+          "P21": 2,
+          "P14": 1
+        }
+      },
+      {
+        "label": "公关 / 客户岗：陪客户陪媒体、随时待命救场",
+        "position_penalty": {
+          "P13": 3,
+          "P28": 2,
+          "P29": 1
+        }
+      }
+    ]
+  },
+  {
+    "id": "D23",
+    "type": "single",
+    "phase": "deep",
+    "dimension": "节奏偏好",
+    "distinguishes": [
+      "P3",
+      "P5",
+      "P25",
+      "P13",
+      "P29",
+      "P31",
+      "P20",
+      "P33",
+      "P32",
+      "P35"
+    ],
+    "title": "哪种“停不下来”的节奏最让你崩溃？",
+    "options": [
+      {
+        "label": "618 / 双 11 大促连轴转、通宵盯数据改活动",
+        "position_penalty": {
+          "P3": 3,
+          "P5": 2,
+          "P25": 2
+        }
+      },
+      {
+        "label": "突发舆情 / 客户危机随时待命、半夜爬起来响应",
+        "position_penalty": {
+          "P13": 3,
+          "P29": 2
+        }
+      },
+      {
+        "label": "Peak Season 连续加班到凌晨、驻场做底稿",
+        "position_penalty": {
+          "P31": 3,
+          "P20": 1
+        }
+      },
+      {
+        "label": "24h stand by 等 mentor 反馈、凌晨改 pitch book / 研报",
+        "position_penalty": {
+          "P33": 3,
+          "P32": 3,
+          "P35": 1
+        }
+      }
+    ]
+  },
+  {
+    "id": "D24",
+    "type": "single",
+    "phase": "deep",
+    "dimension": "节奏偏好",
+    "distinguishes": [
+      "P26",
+      "P14",
+      "P28",
+      "P29",
+      "P3",
+      "P5",
+      "P6",
+      "P33",
+      "P34"
+    ],
+    "title": "以下“项目冲刺”画风，哪个最让你想逃？",
+    "options": [
+      {
+        "label": "新品上市 / GTM 节点前赶方案、开会到深夜",
+        "position_penalty": {
+          "P26": 3,
+          "P14": 2
+        }
+      },
+      {
+        "label": "广告比稿季通宵改提案、周末陪客户改到满意",
+        "position_penalty": {
+          "P28": 3,
+          "P29": 2
+        }
+      },
+      {
+        "label": "大促和商家 / 主播连轴对接排期、盯场到深夜",
+        "position_penalty": {
+          "P5": 3,
+          "P3": 2,
+          "P6": 2
+        }
+      },
+      {
+        "label": "deal / IPO 项目地驻场半年、通宵改 pitch book",
+        "position_penalty": {
+          "P33": 3,
+          "P34": 2
+        }
+      }
+    ]
+  },
+  {
+    "id": "D25",
+    "type": "single",
+    "phase": "deep",
+    "dimension": "节奏偏好",
+    "distinguishes": [
+      "P23",
+      "P17",
+      "P9",
+      "P11",
+      "P20",
+      "P8",
+      "P35",
+      "P32",
+      "P5",
+      "P22",
+      "P27"
+    ],
+    "title": "哪种“时间感”最让你难受？",
+    "options": [
+      {
+        "label": "快到飞起：碎片 IM 几十条追着要、一天切十件事",
+        "position_penalty": {
+          "P23": 3,
+          "P17": 2,
+          "P9": 1
+        }
+      },
+      {
+        "label": "慢到发闷：匀速长周期、几周才推进一小步",
+        "position_penalty": {
+          "P11": 3,
+          "P20": 2,
+          "P8": 1
+        }
+      },
+      {
+        "label": "阶段性爆发：平时还行，财报季 / 覆盖季突然爆炸",
+        "position_penalty": {
+          "P35": 3,
+          "P32": 2
+        }
+      },
+      {
+        "label": "昼夜颠倒：跟播 / 跨时区、作息全乱",
+        "position_penalty": {
+          "P5": 3,
+          "P22": 2,
+          "P27": 1
+        }
+      }
+    ]
+  },
+  {
+    "id": "D26",
+    "type": "single",
+    "phase": "deep",
+    "dimension": "节奏偏好",
+    "distinguishes": [
+      "P14",
+      "P4",
+      "P28",
+      "P29",
+      "P24",
+      "P7",
+      "P11",
+      "P3",
+      "P5",
+      "P6"
+    ],
+    "title": "以下“救火型”工作，哪个最让你想辞职？",
+    "options": [
+      {
+        "label": "现场活动突发状况随时处理、物料没到货急得跳脚",
+        "position_penalty": {
+          "P14": 3,
+          "P4": 2
+        }
+      },
+      {
+        "label": "客户临时改需求牵着走、计划全被打乱",
+        "position_penalty": {
+          "P28": 3,
+          "P29": 1,
+          "P24": 1
+        }
+      },
+      {
+        "label": "DAU / GMV 掉了紧急排查、老板追着要归因",
+        "position_penalty": {
+          "P7": 3,
+          "P11": 2,
+          "P3": 1
+        }
+      },
+      {
+        "label": "主播临时鸽了 / 直播间出状况、马上救场",
+        "position_penalty": {
+          "P5": 3,
+          "P6": 2
+        }
+      }
+    ]
+  },
+  {
+    "id": "D27",
+    "type": "single",
+    "phase": "deep",
+    "dimension": "节奏偏好",
+    "distinguishes": [
+      "P3",
+      "P1",
+      "P7",
+      "P24",
+      "P18",
+      "P19",
+      "P33",
+      "P32",
+      "P34",
+      "P12",
+      "P25",
+      "P14"
+    ],
+    "title": "同样一年实习，你最受不了哪种“时间线”？",
+    "options": [
+      {
+        "label": "本土互联网：当天上线当天出结果、快到没时间思考",
+        "position_penalty": {
+          "P3": 3,
+          "P1": 2,
+          "P7": 1
+        }
+      },
+      {
+        "label": "外企 management trainee：慢悠悠 rotation、流程冗长审批多",
+        "position_penalty": {
+          "P24": 3,
+          "P18": 2,
+          "P19": 1
+        }
+      },
+      {
+        "label": "金融：平时 stand by、deal 一来就通宵地狱",
+        "position_penalty": {
+          "P33": 3,
+          "P32": 2,
+          "P34": 1
+        }
+      },
+      {
+        "label": "品牌 / 市场：跟着 campaign 节点走、大促前地狱大促后放空",
+        "position_penalty": {
+          "P12": 3,
+          "P25": 2,
+          "P14": 1
+        }
+      }
+    ]
+  },
+  {
+    "id": "D28",
+    "type": "single",
+    "phase": "deep",
+    "dimension": "节奏偏好",
+    "distinguishes": [
+      "P3",
+      "P4",
+      "P5",
+      "P31",
+      "P20",
+      "P13",
+      "P29",
+      "P33",
+      "P34",
+      "P26"
+    ],
+    "title": "哪种“加班画风”最劝退你？",
+    "options": [
+      {
+        "label": "大促 / 红包项目全员连续加班、节假日不休",
+        "position_penalty": {
+          "P3": 3,
+          "P4": 2,
+          "P5": 1
+        }
+      },
+      {
+        "label": "Peak Season（1-4 月）连续通宵、驻场出差",
+        "position_penalty": {
+          "P31": 3,
+          "P20": 1
+        }
+      },
+      {
+        "label": "舆情 / 公关随时待命、24 小时不能关机",
+        "position_penalty": {
+          "P13": 3,
+          "P29": 2
+        }
+      },
+      {
+        "label": "上市 / deal 节点前连续熬夜、住偏僻酒店半年",
+        "position_penalty": {
+          "P33": 3,
+          "P34": 2,
+          "P26": 1
+        }
+      }
+    ]
+  },
+  {
+    "id": "D29",
+    "type": "single",
+    "phase": "deep",
+    "dimension": "节奏偏好",
+    "distinguishes": [
+      "P8",
+      "P20",
+      "P11",
+      "P35",
+      "P32",
+      "P21",
+      "P30",
+      "P23",
+      "P19"
+    ],
+    "title": "以下“节奏稳定但另有代价”的活，哪个你最想避开？",
+    "options": [
+      {
+        "label": "匀速但重复：每天审内容 / 核数据，机械循环",
+        "position_penalty": {
+          "P8": 3,
+          "P20": 2
+        }
+      },
+      {
+        "label": "慢但憋闷：写研究报告闭门造车、几周磨一篇",
+        "position_penalty": {
+          "P11": 2,
+          "P35": 2,
+          "P32": 1
+        }
+      },
+      {
+        "label": "稳定坐班但打杂：扫描录入、跑流程、盖章",
+        "position_penalty": {
+          "P21": 3,
+          "P30": 2
+        }
+      },
+      {
+        "label": "长周期项目：几个月才见成果、进度全靠催",
+        "position_penalty": {
+          "P23": 3,
+          "P19": 1
+        }
+      }
+    ]
+  },
+  {
+    "id": "D30",
+    "type": "single",
+    "phase": "deep",
+    "dimension": "节奏偏好",
+    "distinguishes": [
+      "P28",
+      "P17",
+      "P23",
+      "P5",
+      "P22",
+      "P27",
+      "P33",
+      "P14",
+      "P26",
+      "P3",
+      "P25",
+      "P6"
+    ],
+    "title": "哪种“时间不由自己”的日常最让你崩溃？",
+    "options": [
+      {
+        "label": "随时被老板 / 客户的碎片需求打断、全天待命",
+        "position_penalty": {
+          "P28": 3,
+          "P17": 2,
+          "P23": 1
+        }
+      },
+      {
+        "label": "作息跟着直播间 / 海外时区走、日夜颠倒",
+        "position_penalty": {
+          "P5": 3,
+          "P22": 2,
+          "P27": 2
+        }
+      },
+      {
+        "label": "关键节点通宵冲刺、平时相对空档",
+        "position_penalty": {
+          "P33": 3,
+          "P14": 2,
+          "P26": 1
+        }
+      },
+      {
+        "label": "每逢大促 / 旺季连轴转、旺季淡季两极分化",
+        "position_penalty": {
+          "P3": 3,
+          "P25": 2,
+          "P6": 1
+        }
+      }
+    ]
+  },
+  {
+    "id": "D31",
+    "type": "single",
+    "phase": "deep",
+    "dimension": "权责偏好",
+    "distinguishes": [
+      "P16",
+      "P3",
+      "P30",
+      "P28",
+      "P29",
+      "P13",
+      "P12",
+      "P34",
+      "P35",
+      "P7"
+    ],
+    "title": "哪种“扛结果”的压力最让你想逃？",
+    "options": [
+      {
+        "label": "一个人背 GMV / 销售业绩、完不成扣钱被问责",
+        "position_penalty": {
+          "P16": 3,
+          "P3": 2,
+          "P30": 2
+        }
+      },
+      {
+        "label": "作为乙方背客户满意度、客户不爽就丢单",
+        "position_penalty": {
+          "P28": 3,
+          "P29": 2
+        }
+      },
+      {
+        "label": "背舆论 / 危机的锅、一句话说错就上热搜",
+        "position_penalty": {
+          "P13": 3,
+          "P12": 1
+        }
+      },
+      {
+        "label": "投资决策押对押错，要对 LP / 基金经理负责",
+        "position_penalty": {
+          "P34": 3,
+          "P35": 3,
+          "P7": 1
+        }
+      }
+    ]
+  },
+  {
+    "id": "D32",
+    "type": "single",
+    "phase": "deep",
+    "dimension": "权责偏好",
+    "distinguishes": [
+      "P9",
+      "P10",
+      "P7",
+      "P23",
+      "P15",
+      "P16",
+      "P34",
+      "P35",
+      "P32"
+    ],
+    "title": "以下“拍板担责”处境，哪个最让你难受？",
+    "options": [
+      {
+        "label": "需求天天变还要自己判断拍板、扛迭代结果",
+        "position_penalty": {
+          "P9": 3,
+          "P10": 2
+        }
+      },
+      {
+        "label": "定策略推落地、上线后被追效果好不好",
+        "position_penalty": {
+          "P7": 3,
+          "P23": 1
+        }
+      },
+      {
+        "label": "独立签下客户 / 谈成合作，成败全看你",
+        "position_penalty": {
+          "P15": 3,
+          "P16": 2
+        }
+      },
+      {
+        "label": "方向模糊却要对投资 / 研究结论负责",
+        "position_penalty": {
+          "P34": 2,
+          "P35": 3,
+          "P32": 1
+        }
+      }
+    ]
+  },
+  {
+    "id": "D33",
+    "type": "single",
+    "phase": "deep",
+    "dimension": "权责偏好",
+    "distinguishes": [
+      "P21",
+      "P17",
+      "P8",
+      "P1",
+      "P28",
+      "P30",
+      "P22",
+      "P23",
+      "P14",
+      "P9",
+      "P10",
+      "P34"
+    ],
+    "title": "哪种“权责错位”最让你窒息？",
+    "options": [
+      {
+        "label": "只是工具人、重复搬砖，完全接触不到核心决策",
+        "position_penalty": {
+          "P21": 3,
+          "P17": 2,
+          "P8": 2
+        }
+      },
+      {
+        "label": "入职无交接、完全用脸 landing、学习全靠看遗留文档",
+        "position_penalty": {
+          "P1": 2,
+          "P28": 2,
+          "P30": 2,
+          "P22": 1
+        }
+      },
+      {
+        "label": "责任大过权限、出事要背锅但基本说了不算",
+        "position_penalty": {
+          "P23": 3,
+          "P14": 2
+        }
+      },
+      {
+        "label": "要独立拍板、没人给你兜底",
+        "position_penalty": {
+          "P9": 3,
+          "P10": 2,
+          "P34": 1
+        }
+      }
+    ]
+  },
+  {
+    "id": "D34",
+    "type": "single",
+    "phase": "deep",
+    "dimension": "权责偏好",
+    "distinguishes": [
+      "P23",
+      "P21",
+      "P16",
+      "P3",
+      "P30",
+      "P31",
+      "P32",
+      "P10",
+      "P7",
+      "P34"
+    ],
+    "title": "以下“背锅”场景，哪个你最不能忍？",
+    "options": [
+      {
+        "label": "项目延期被追进度、跨团队冲突算你头上",
+        "position_penalty": {
+          "P23": 3,
+          "P21": 1
+        }
+      },
+      {
+        "label": "KPI 未达要向 VP / 客户汇报解释、写检讨",
+        "position_penalty": {
+          "P16": 3,
+          "P3": 2,
+          "P30": 1
+        }
+      },
+      {
+        "label": "底稿 / 报告数据出错要担责、影响出具意见",
+        "position_penalty": {
+          "P31": 3,
+          "P32": 2
+        }
+      },
+      {
+        "label": "决策失误的锅自己背、押错方向影响一大片",
+        "position_penalty": {
+          "P10": 3,
+          "P7": 2,
+          "P34": 1
+        }
+      }
+    ]
+  },
+  {
+    "id": "D35",
+    "type": "single",
+    "phase": "deep",
+    "dimension": "权责偏好",
+    "distinguishes": [
+      "P33",
+      "P21",
+      "P31",
+      "P30",
+      "P17",
+      "P11",
+      "P14",
+      "P4",
+      "P28"
+    ],
+    "title": "哪种“没参与感”的处境最劝退你？",
+    "options": [
+      {
+        "label": "天天打杂：打流水、贴发票、修打印机、订盒饭",
+        "position_penalty": {
+          "P33": 3,
+          "P31": 2
+        }
+      },
+      {
+        "label": "帮领导写材料 / 思想汇报、没有自己的产出",
+        "position_penalty": {
+          "P30": 3,
+          "P21": 1
+        }
+      },
+      {
+        "label": "做支持角色：给销售 / 业务搭报表，功劳都是别人的",
+        "position_penalty": {
+          "P17": 3,
+          "P11": 1
+        }
+      },
+      {
+        "label": "执行别人定好的方案：只负责落地、没有话语权",
+        "position_penalty": {
+          "P14": 3,
+          "P4": 2,
+          "P28": 1
+        }
+      }
+    ]
+  },
+  {
+    "id": "D36",
+    "type": "single",
+    "phase": "deep",
+    "dimension": "权责偏好",
+    "distinguishes": [
+      "P23",
+      "P3",
+      "P9",
+      "P34",
+      "P35",
+      "P10",
+      "P7",
+      "P16",
+      "P15",
+      "P30"
+    ],
+    "title": "以下“责任气质”，哪个最不适合你？",
+    "options": [
+      {
+        "label": "owner 型：项目 / 大促全权负责，结果全压你身上",
+        "position_penalty": {
+          "P23": 3,
+          "P3": 2,
+          "P9": 1
+        }
+      },
+      {
+        "label": "投资型：管一笔钱 / 一个组合，对收益负责",
+        "position_penalty": {
+          "P34": 3,
+          "P35": 2
+        }
+      },
+      {
+        "label": "增长型：背用户 / 收入增长指标，掉了就要交代",
+        "position_penalty": {
+          "P10": 3,
+          "P7": 2
+        }
+      },
+      {
+        "label": "销售型：背签约额、背回款，数字就是尊严",
+        "position_penalty": {
+          "P16": 3,
+          "P15": 2,
+          "P30": 1
+        }
+      }
+    ]
+  },
+  {
+    "id": "D37",
+    "type": "single",
+    "phase": "deep",
+    "dimension": "权责偏好",
+    "distinguishes": [
+      "P9",
+      "P7",
+      "P23",
+      "P16",
+      "P15",
+      "P30",
+      "P21",
+      "P8",
+      "P17",
+      "P28",
+      "P29",
+      "P31"
+    ],
+    "title": "哪种“权责画像”的岗位你最想避开？",
+    "options": [
+      {
+        "label": "高决策高压：PM / 策略，天天拍板扛迭代",
+        "position_penalty": {
+          "P9": 3,
+          "P7": 2,
+          "P23": 1
+        }
+      },
+      {
+        "label": "高业绩压力：销售 / KA / BD，业绩定生死",
+        "position_penalty": {
+          "P16": 3,
+          "P15": 2,
+          "P30": 1
+        }
+      },
+      {
+        "label": "纯执行低权限：行政 / 审核 / 销售支持，工具人",
+        "position_penalty": {
+          "P21": 3,
+          "P8": 2,
+          "P17": 2
+        }
+      },
+      {
+        "label": "乙方 / 服务方：伺候甲方、背客户满意度没主导权",
+        "position_penalty": {
+          "P28": 3,
+          "P29": 2,
+          "P31": 1
+        }
+      }
+    ]
+  },
+  {
+    "id": "T1",
+    "type": "multi_2of5",
+    "phase": "tiebreak",
+    "dimension": "综合",
+    "title": "临门一脚：以下工作气质，你最讨厌哪 2 个？",
+    "options": [
+      {
+        "label": "常年跟 Excel 表格和数字打交道",
+        "position_penalty": {
+          "P11": 2,
+          "P31": 2,
+          "P17": 2,
+          "P3": 1
+        }
+      },
+      {
+        "label": "全英文邮件和 PPT，跟外籍老板 / 总部对接",
+        "position_penalty": {
+          "P24": 2,
+          "P26": 2,
+          "P25": 2,
+          "P22": 1
+        }
+      },
+      {
+        "label": "作为乙方伺候甲方，随时改需求陪客户",
+        "position_penalty": {
+          "P28": 2,
+          "P29": 2
+        }
+      },
+      {
+        "label": "背销售 / GMV 硬指标，完不成掉工资",
+        "position_penalty": {
+          "P16": 2,
+          "P30": 2,
+          "P3": 2,
+          "P6": 1
+        }
+      },
+      {
+        "label": "工具人属性，重复搬砖没参与感",
+        "position_penalty": {
+          "P21": 2,
+          "P8": 2,
+          "P17": 1,
+          "P30": 1
+        }
+      }
+    ]
+  },
+  {
+    "id": "T2",
+    "type": "multi_2of5",
+    "phase": "tiebreak",
+    "dimension": "综合",
+    "title": "最后取舍：以下 5 种“隐形代价”，挑出你最想彻底避开的 2 个",
+    "options": [
+      {
+        "label": "要经常出差 / 驻场，长期不在家",
+        "position_penalty": {
+          "P31": 2,
+          "P33": 2,
+          "P26": 1,
+          "P22": 1
+        }
+      },
+      {
+        "label": "长周期看不到成果，几个月磨一件事",
+        "position_penalty": {
+          "P11": 2,
+          "P20": 2,
+          "P23": 2,
+          "P35": 1
+        }
+      },
+      {
+        "label": "远离核心 / 总部，在边缘打辅助",
+        "position_penalty": {
+          "P17": 2,
+          "P21": 2,
+          "P14": 1,
+          "P8": 1
+        }
+      },
+      {
+        "label": "高压高强度，长期精神紧绷",
+        "position_penalty": {
+          "P33": 2,
+          "P28": 2,
+          "P13": 2,
+          "P3": 1
+        }
+      },
+      {
+        "label": "看着光鲜实则苦力，落差大",
+        "position_penalty": {
+          "P34": 2,
+          "P30": 2,
+          "P29": 2,
+          "P33": 1
+        }
+      }
+    ]
+  }
+]

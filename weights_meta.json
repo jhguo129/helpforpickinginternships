@@ -1,0 +1,57 @@
+{
+  "version": "4.0",
+  "dimensions": ["内容偏好", "数据密度", "人际密度", "节奏偏好", "权责偏好"],
+  "dimension_desc": {
+    "内容偏好": "岗位是否重内容创作（写稿、剪辑、创意策划）",
+    "数据密度": "岗位与数字 / 报表 / BI 打交道的频率",
+    "人际密度": "岗位高频对人沟通（谈判、汇报、协调）的强度",
+    "节奏偏好": "快节奏 KPI 冲刺 vs 稳定长周期",
+    "权责偏好": "决策 / 背 KPI 型 vs 支持 / 执行型"
+  },
+  "score_range": [-2, 2],
+  "algorithm_v4": {
+    "name": "混合失配模型（基础题过滤 + Phase1 维度扣分 + Phase2 直接岗位扣分）",
+    "steps": [
+      "Step 0 · 基础题（B01 专业 / B02 语言）：决定硬过滤候选池 + 软惩罚基线",
+      "Step 1 · Phase1 五维扣分：user_penalty[d] = Σ 选中项 penalty[d]",
+      "Step 2 · 维度失配：dim[i] = Σ_d ( user_penalty[d] × max(0, profile[i][d]) )",
+      "Step 3 · Phase2 直接岗位扣分：direct[i] = Σ 深挖题选中项 position_penalty[i]",
+      "Step 4 · Phase3 五选二直接岗位扣分：每选中 1 项累加一次 position_penalty[i]",
+      "Step 5 · 软惩罚：soft[i] = 专业软惩罚(bg) + 语言软惩罚(english_speaking)",
+      "Step 6 · 硬过滤：从候选池剔除被 B01/B02 硬过滤的岗位（bg_requirement / minor_lang）",
+      "Step 7 · 合并：mismatch[i] = dim[i] + direct[i] + soft[i]，升序排序"
+    ],
+    "hard_filter": {
+      "bg": "非商科用户（B01 非商科）对 bg_requirement ∈ hard_filter_bg 的岗位直接剔除；hard_business=投行/PE·VC/基金主观研究/卖方研究/四大审计",
+      "lang": "非小语种用户对 lang_requirement 为具体小语种字符串的岗位直接剔除（本轮 35 岗位无硬小语种岗）"
+    },
+    "soft_penalty": {
+      "bg_soft_business": "银行客户经理等 soft_business 岗位：文史哲 +5 / 其他 +3（艺术类直接硬过滤）",
+      "english_speaking": "英文不足 +5 / 字面沟通没问题 +2，作用于 lang_requirement==english_speaking 岗位（外企 mkt&电商 / Trade Marketing / 海外 GTM / 海外 KOL）"
+    }
+  },
+  "sort": "ascending",
+  "recommend_top_k": 3,
+  "avoid_bottom_k": 3,
+  "match_percent_display": "round(100 * (1 - mismatch[i] / max_j mismatch[j]))",
+  "quiz_length": 17,
+  "adaptive": {
+    "enabled": true,
+    "note": "总题量固定 17 题：阶段零基础 2 题（专业/语言，人人相同）→ 阶段一定位 5 题（五维各 1，维度扣分）→ 阶段二深挖 8 题（按讨厌维度 + 候选池区分度个性化选题，直接岗位扣分）→ 阶段三决胜 2 题（跨维度气质五选二）",
+    "phase_layout": { "prerequisite": 2, "screener": 5, "deep": 8, "tiebreak": 2 },
+    "deep_recipe": { "top1": 3, "top2": 3, "mid": 1, "bottom": 1 },
+    "deep_selection": "在维度配方基础上，用 distinguishesScore = |q.distinguishes ∩ 候选池| / |q.distinguishes| 对同维度题排序，优先选最能区分当前候选池的深挖题"
+  },
+  "question_bank": { "prerequisite": 2, "screener": 5, "deep": 37, "tiebreak": 2, "total": 46 },
+  "traits_system": {
+    "note": "每个岗位打 2-4 个气质标签，用于结果解释与深挖题气质区分",
+    "groups": {
+      "公司性质": ["外企", "本土", "外企&本土通用"],
+      "甲乙方": ["甲方", "乙方"],
+      "节奏": ["快节奏", "慢节奏", "混合"],
+      "权责气质": ["决策型", "执行型", "工具人型"],
+      "岗位气质": ["创意型", "分析型", "销售型", "协调型"],
+      "地理气质": ["国内为主", "出海为主", "国际化"]
+    }
+  }
+}
